@@ -1,0 +1,42 @@
+{
+  "before": {
+    "n": 4000,
+    "appended_tag_list": 0.95475,
+    "anime_tags (1girl, 2boys, solo ...)": 0.3865,
+    "says_night_on_day_frames": 0.9758408337280909,
+    "colour_words": 0.3795,
+    "visible_light_claims": 0.55875,
+    "says_no_people_but_people_annotated": 0.7780149413020278,
+    "people_annotated_but_not_mentioned": 0.4183564567769477,
+    "mean_words": 95.032
+  },
+  "after": {
+    "n": 4000,
+    "appended_tag_list": 0.0,
+    "anime_tags (1girl, 2boys, solo ...)": 0.0,
+    "says_night_on_day_frames": 0.0,
+    "colour_words": 0.0,
+    "visible_light_claims": 0.0,
+    "says_no_people_but_people_annotated": 0.0,
+    "people_annotated_but_not_mentioned": 0.0,
+    "mean_words": 58.29575
+  },
+  "original_sentences": {
+    "time of day": 4369,
+    "objects/counts": 9698,
+    "kept": 1471,
+    "camera boilerplate": 1987,
+    "visible light": 2219,
+    "colour": 201,
+    "mood": 594,
+    "unverifiable weather": 78,
+    "image artefacts": 472,
+    "emptiness claims": 92,
+    "duplicate": 2,
+    "snow outside winter": 81
+  },
+  "split": {
+    "train": 3168,
+    "test": 832
+  }
+}

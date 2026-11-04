@@ -1,0 +1,1261 @@
+qid,task,image,object,gt,question
+0,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000664-97vkhamhdao9FoFJB.jpg,,,Write the caption for this thermal image.
+1,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000577-vuZ2mGrpNhCZtPuyG.jpg,,,Write the caption for this thermal image.
+2,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000442-Mr3rTJPGat58voK4x.jpg,,,Write the caption for this thermal image.
+3,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000455-LdREiaSvQsJ5Yzqaa.jpg,,,Write the caption for this thermal image.
+4,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000397-xnB2fjYrz3Go3udw5.jpg,,,Write the caption for this thermal image.
+5,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000499-4g95pSW6mKhazr3J9.jpg,,,Write the caption for this thermal image.
+6,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001228-8wx5RZ7BDzaNeugc5.jpg,,,Write the caption for this thermal image.
+7,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000347-MNX434w4XEt5gRjvy.jpg,,,Write the caption for this thermal image.
+8,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000023-gjam63LCxRvytfkue.jpg,,,Write the caption for this thermal image.
+9,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000124-wuTT4nLbN58NNQGCz.jpg,,,Write the caption for this thermal image.
+10,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001368-vcLW39W3tiwA5NnXB.jpg,,,Write the caption for this thermal image.
+11,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001011-ZMpiccHBPNveZnSak.jpg,,,Write the caption for this thermal image.
+12,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000949-ACNZA77kDzhhMCNyW.jpg,,,Write the caption for this thermal image.
+13,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000272-4iF8YWQXCsMdQwXqH.jpg,,,Write the caption for this thermal image.
+14,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000282-2MjMENAnfGTqyT8dk.jpg,,,Write the caption for this thermal image.
+15,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000452-YdpLwa5RJgeobKqZp.jpg,,,Write the caption for this thermal image.
+16,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000089-yNySGdPrfDFTEzffv.jpg,,,Write the caption for this thermal image.
+17,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000869-DsGHfzAfcWjRSJc8J.jpg,,,Write the caption for this thermal image.
+18,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000190-cx2Csuyt7RjvCqBWN.jpg,,,Write the caption for this thermal image.
+19,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000196-xJczyAyRAaDf9f8bf.jpg,,,Write the caption for this thermal image.
+20,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008005-HC9Ddxy4eneQnwkgL.jpg,,,Write the caption for this thermal image.
+21,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006471-KK27K9Ce9uWCkHxrp.jpg,,,Write the caption for this thermal image.
+22,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006415-Q4HikkkQme5wALKQz.jpg,,,Write the caption for this thermal image.
+23,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000752-HwcMYJRrmGWcruAqw.jpg,,,Write the caption for this thermal image.
+24,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001200-L9GkmZ6uSpwR7yNsn.jpg,,,Write the caption for this thermal image.
+25,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000407-xjDeoryTfQffTPzJz.jpg,,,Write the caption for this thermal image.
+26,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001065-5bAAPJ7Wst6a97z9F.jpg,,,Write the caption for this thermal image.
+27,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000591-9TkCrRqyEJatP9exX.jpg,,,Write the caption for this thermal image.
+28,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000480-aWSuzqzRxhFb8zSj5.jpg,,,Write the caption for this thermal image.
+29,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000335-xQ4MNjseJFCoJxB3r.jpg,,,Write the caption for this thermal image.
+30,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000810-YXi3wFm6vfmzAD5zJ.jpg,,,Write the caption for this thermal image.
+31,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000061-nCBnsqqENAFFSvC9E.jpg,,,Write the caption for this thermal image.
+32,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000101-EhNDT9f7dKNqLqsoi.jpg,,,Write the caption for this thermal image.
+33,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006393-4CmWLRiGKdE4y8qdq.jpg,,,Write the caption for this thermal image.
+34,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007904-2AgDcwKypTSwnj8WS.jpg,,,Write the caption for this thermal image.
+35,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000391-2sXAztD4tqq2A5qoY.jpg,,,Write the caption for this thermal image.
+36,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000548-buMd9ntYpWCuimtm3.jpg,,,Write the caption for this thermal image.
+37,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000412-6evGwNypcRyaa6QTh.jpg,,,Write the caption for this thermal image.
+38,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000519-sk9vNJgbgx6yJDRKd.jpg,,,Write the caption for this thermal image.
+39,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000723-LDeJDyMdnqTYG6ALL.jpg,,,Write the caption for this thermal image.
+40,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000967-2DNSqQZh3w3A9gSvc.jpg,,,Write the caption for this thermal image.
+41,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000148-zQidGFgSLigWLc4hg.jpg,,,Write the caption for this thermal image.
+42,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000053-3DtD28HJ4uGDaEcAS.jpg,,,Write the caption for this thermal image.
+43,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000508-ScdS2vXpsHpeRhCnN.jpg,,,Write the caption for this thermal image.
+44,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000816-sL3oFPcGWQG4RRaBp.jpg,,,Write the caption for this thermal image.
+45,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000107-oHxznHuLSdKQidwyc.jpg,,,Write the caption for this thermal image.
+46,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008061-Sa2Ri6bDr9yS5AudG.jpg,,,Write the caption for this thermal image.
+47,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000390-zBRqhLFYQep3rWbCE.jpg,,,Write the caption for this thermal image.
+48,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000475-epFvSDB3v7M7N9kiD.jpg,,,Write the caption for this thermal image.
+49,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001340-JmZktxNunjDkXx4ue.jpg,,,Write the caption for this thermal image.
+50,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000842-a7kjXBvnaFqJ7vkR7.jpg,,,Write the caption for this thermal image.
+51,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000463-gvLarQTtqaeW9g5MT.jpg,,,Write the caption for this thermal image.
+52,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000244-xf3Qpgg5FnTyRFXMq.jpg,,,Write the caption for this thermal image.
+53,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000441-bgd6jEJWb3hhLh9rY.jpg,,,Write the caption for this thermal image.
+54,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001144-mdj6PF5zzTWKep6iX.jpg,,,Write the caption for this thermal image.
+55,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001056-95qGqGi3QmaRo2jtz.jpg,,,Write the caption for this thermal image.
+56,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000488-cjeQiHs6AnEB4zcvr.jpg,,,Write the caption for this thermal image.
+57,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000071-8aQx3wMxCSRYZc4p8.jpg,,,Write the caption for this thermal image.
+58,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000694-x85a8swmh7fzjEbzx.jpg,,,Write the caption for this thermal image.
+59,caption,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000167-3iZFqQbbgWb6i6Rxv.jpg,,,Write the caption for this thermal image.
+60,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000745-L6K5SC6fYjHNC8uff.jpg,person,1,How many people are visible in this thermal image?
+61,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000745-L6K5SC6fYjHNC8uff.jpg,car,1,Count the cars in this scene.
+62,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000753-dawkATbPddDMwqFHZ.jpg,person,1,Count the people in this scene.
+63,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000753-dawkATbPddDMwqFHZ.jpg,car,1,What is the number of cars in this infrared frame?
+64,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000762-6aivYxHefyTwZzPBv.jpg,person,1,What is the number of people in this infrared frame?
+65,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000762-6aivYxHefyTwZzPBv.jpg,car,1,How many cars can you see?
+66,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000771-8HiygT28jzq2TaiNw.jpg,person,1,How many people can you see?
+67,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000771-8HiygT28jzq2TaiNw.jpg,car,1,What is the number of cars in this infrared frame?
+68,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000780-H26ChvwsyEFy8qmHd.jpg,person,1,Count the people in this scene.
+69,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000780-H26ChvwsyEFy8qmHd.jpg,car,1,What is the number of cars in this infrared frame?
+70,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000789-uABtKsCKjHfdsyTxP.jpg,person,1,What is the number of people in this infrared frame?
+71,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000789-uABtKsCKjHfdsyTxP.jpg,car,1,How many cars are visible in this thermal image?
+72,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000798-ka8NeEar8sbgxkcGf.jpg,person,1,Count the people in this scene.
+73,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000798-ka8NeEar8sbgxkcGf.jpg,car,1,How many cars are visible in this thermal image?
+74,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000807-a85QgDKXuYLB9KNCh.jpg,person,1,What is the number of people in this infrared frame?
+75,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000807-a85QgDKXuYLB9KNCh.jpg,car,1,How many cars are visible in this thermal image?
+76,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000816-sL3oFPcGWQG4RRaBp.jpg,person,1,Count the people in this scene.
+77,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000816-sL3oFPcGWQG4RRaBp.jpg,car,1,Count the cars in this scene.
+78,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000825-zKAPHX5ksJhYYmrG6.jpg,person,1,What is the number of people in this infrared frame?
+79,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000825-zKAPHX5ksJhYYmrG6.jpg,car,1,Count the cars in this scene.
+80,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000833-yiFM8Q5ezwMeT2uw9.jpg,person,1,How many people can you see?
+81,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000833-yiFM8Q5ezwMeT2uw9.jpg,car,1,How many cars can you see?
+82,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000842-a7kjXBvnaFqJ7vkR7.jpg,person,1,How many people are visible in this thermal image?
+83,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000842-a7kjXBvnaFqJ7vkR7.jpg,car,1,How many cars can you see?
+84,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000851-3vqpDD8gYhCaoYnhi.jpg,person,1,What is the number of people in this infrared frame?
+85,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000851-3vqpDD8gYhCaoYnhi.jpg,car,1,Count the cars in this scene.
+86,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000860-gSsyewyQdmuhs64dh.jpg,person,1,How many people are visible in this thermal image?
+87,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000860-gSsyewyQdmuhs64dh.jpg,car,1,How many cars are visible in this thermal image?
+88,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000869-DsGHfzAfcWjRSJc8J.jpg,person,1,How many people are visible in this thermal image?
+89,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000869-DsGHfzAfcWjRSJc8J.jpg,car,1,Count the cars in this scene.
+90,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000878-sXCyDDa4KcqDpmfTY.jpg,person,1,Count the people in this scene.
+91,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000878-sXCyDDa4KcqDpmfTY.jpg,car,1,How many cars are visible in this thermal image?
+92,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000887-phsLrxHFmzYoJapaX.jpg,person,1,How many people are visible in this thermal image?
+93,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000887-phsLrxHFmzYoJapaX.jpg,car,1,How many cars are visible in this thermal image?
+94,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000896-Wn6jG5YxgkAF4fRck.jpg,person,1,Count the people in this scene.
+95,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000896-Wn6jG5YxgkAF4fRck.jpg,car,1,What is the number of cars in this infrared frame?
+96,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000905-pYESQ9eaxDBiWceLr.jpg,person,1,Count the people in this scene.
+97,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000905-pYESQ9eaxDBiWceLr.jpg,car,1,Count the cars in this scene.
+98,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000914-96h3d3Wz7E9rmkonr.jpg,person,1,What is the number of people in this infrared frame?
+99,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000914-96h3d3Wz7E9rmkonr.jpg,car,1,How many cars are visible in this thermal image?
+100,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000922-fjgcD78CJaxiSXCez.jpg,person,1,How many people can you see?
+101,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000922-fjgcD78CJaxiSXCez.jpg,car,1,How many cars are visible in this thermal image?
+102,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000931-ZprM3rBWRdBfLNjuX.jpg,person,1,How many people are visible in this thermal image?
+103,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000931-ZprM3rBWRdBfLNjuX.jpg,car,1,How many cars can you see?
+104,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000940-9aRRtfqX4nf4rTkkh.jpg,person,1,How many people are visible in this thermal image?
+105,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000940-9aRRtfqX4nf4rTkkh.jpg,car,1,Count the cars in this scene.
+106,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000949-ACNZA77kDzhhMCNyW.jpg,person,1,How many people can you see?
+107,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000949-ACNZA77kDzhhMCNyW.jpg,car,1,Count the cars in this scene.
+108,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000958-LfKMJjwQzFuJKptfe.jpg,person,1,How many people are visible in this thermal image?
+109,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000958-LfKMJjwQzFuJKptfe.jpg,car,1,Count the cars in this scene.
+110,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000967-2DNSqQZh3w3A9gSvc.jpg,person,1,How many people are visible in this thermal image?
+111,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000967-2DNSqQZh3w3A9gSvc.jpg,car,1,How many cars can you see?
+112,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000976-MCu2pMd9qd36Zokjn.jpg,person,1,Count the people in this scene.
+113,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000976-MCu2pMd9qd36Zokjn.jpg,car,1,Count the cars in this scene.
+114,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000985-F4aj2buKb35kg9KrH.jpg,person,1,How many people are visible in this thermal image?
+115,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000985-F4aj2buKb35kg9KrH.jpg,car,1,How many cars can you see?
+116,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000994-BJZAHgLmDHWixRqGp.jpg,person,1,How many people are visible in this thermal image?
+117,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000994-BJZAHgLmDHWixRqGp.jpg,car,1,How many cars are visible in this thermal image?
+118,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001002-woJTrhk2wbogXEhEc.jpg,person,1,What is the number of people in this infrared frame?
+119,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001002-woJTrhk2wbogXEhEc.jpg,car,1,How many cars can you see?
+120,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001011-ZMpiccHBPNveZnSak.jpg,person,1,How many people can you see?
+121,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001011-ZMpiccHBPNveZnSak.jpg,car,1,What is the number of cars in this infrared frame?
+122,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001020-7oXZ9FLEGFcAgn2vD.jpg,person,1,What is the number of people in this infrared frame?
+123,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001020-7oXZ9FLEGFcAgn2vD.jpg,car,1,How many cars are visible in this thermal image?
+124,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001029-oous55QduqBrX3xhD.jpg,person,1,How many people are visible in this thermal image?
+125,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001029-oous55QduqBrX3xhD.jpg,car,1,How many cars can you see?
+126,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001038-eA8amMBKNxhps6FbE.jpg,person,1,What is the number of people in this infrared frame?
+127,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001038-eA8amMBKNxhps6FbE.jpg,car,1,How many cars are visible in this thermal image?
+128,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001047-HGAhDYEyc2FLaDzRo.jpg,person,1,What is the number of people in this infrared frame?
+129,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001047-HGAhDYEyc2FLaDzRo.jpg,car,1,What is the number of cars in this infrared frame?
+130,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001056-95qGqGi3QmaRo2jtz.jpg,person,1,Count the people in this scene.
+131,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001056-95qGqGi3QmaRo2jtz.jpg,car,1,What is the number of cars in this infrared frame?
+132,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001065-5bAAPJ7Wst6a97z9F.jpg,person,1,What is the number of people in this infrared frame?
+133,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001065-5bAAPJ7Wst6a97z9F.jpg,car,1,What is the number of cars in this infrared frame?
+134,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001074-TMZdAu2aH3uA4PhfH.jpg,person,1,How many people can you see?
+135,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001074-TMZdAu2aH3uA4PhfH.jpg,car,1,How many cars can you see?
+136,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000099-rbCJf3jqi8N8SHmrk.jpg,person,0,How many people are visible in this thermal image?
+137,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000099-rbCJf3jqi8N8SHmrk.jpg,car,0,What is the number of cars in this infrared frame?
+138,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000109-xgREg43sgTFBBCHSt.jpg,person,0,Count the people in this scene.
+139,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000109-xgREg43sgTFBBCHSt.jpg,car,0,What is the number of cars in this infrared frame?
+140,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000120-TgQwYbppPoCuDvD2g.jpg,person,0,What is the number of people in this infrared frame?
+141,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000120-TgQwYbppPoCuDvD2g.jpg,car,0,What is the number of cars in this infrared frame?
+142,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000131-u496MnqnC9PN3ZRH3.jpg,person,0,How many people can you see?
+143,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000131-u496MnqnC9PN3ZRH3.jpg,car,0,How many cars are visible in this thermal image?
+144,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000142-3wsWuhA2JDZPsMd33.jpg,person,0,What is the number of people in this infrared frame?
+145,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000142-3wsWuhA2JDZPsMd33.jpg,car,0,How many cars are visible in this thermal image?
+146,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000153-E4DQKFW3PXD7pLPNa.jpg,person,0,What is the number of people in this infrared frame?
+147,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000153-E4DQKFW3PXD7pLPNa.jpg,car,0,What is the number of cars in this infrared frame?
+148,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000163-mRum2Qz5cfF6CyAjT.jpg,person,0,Count the people in this scene.
+149,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000163-mRum2Qz5cfF6CyAjT.jpg,car,0,How many cars can you see?
+150,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000174-sNZEoywBz2NAgErBa.jpg,person,0,How many people can you see?
+151,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000174-sNZEoywBz2NAgErBa.jpg,car,0,How many cars are visible in this thermal image?
+152,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000185-2GNL79kKxnZBeix9j.jpg,person,0,How many people are visible in this thermal image?
+153,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000185-2GNL79kKxnZBeix9j.jpg,car,0,What is the number of cars in this infrared frame?
+154,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000196-xJczyAyRAaDf9f8bf.jpg,person,0,How many people can you see?
+155,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000196-xJczyAyRAaDf9f8bf.jpg,car,0,What is the number of cars in this infrared frame?
+156,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000207-WuR9X5edvTLESMCph.jpg,person,0,How many people are visible in this thermal image?
+157,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000207-WuR9X5edvTLESMCph.jpg,car,0,Count the cars in this scene.
+158,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000217-8X8yamk8ww8Gnb9Qc.jpg,person,0,How many people can you see?
+159,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000217-8X8yamk8ww8Gnb9Qc.jpg,car,0,How many cars can you see?
+160,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000228-8LGFjCaSyeNTu3sbJ.jpg,person,0,Count the people in this scene.
+161,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000228-8LGFjCaSyeNTu3sbJ.jpg,car,0,Count the cars in this scene.
+162,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000239-gwmsNrRaLDbA3v5KA.jpg,person,0,How many people can you see?
+163,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000239-gwmsNrRaLDbA3v5KA.jpg,car,0,How many cars are visible in this thermal image?
+164,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000250-qpCRxKWEHmBGfsgWJ.jpg,person,0,What is the number of people in this infrared frame?
+165,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000250-qpCRxKWEHmBGfsgWJ.jpg,car,0,How many cars can you see?
+166,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000261-GcNchqAi9ekCSqbNC.jpg,person,0,How many people can you see?
+167,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000261-GcNchqAi9ekCSqbNC.jpg,car,0,How many cars are visible in this thermal image?
+168,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000272-4iF8YWQXCsMdQwXqH.jpg,person,0,How many people can you see?
+169,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000272-4iF8YWQXCsMdQwXqH.jpg,car,0,What is the number of cars in this infrared frame?
+170,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000282-2MjMENAnfGTqyT8dk.jpg,person,0,How many people are visible in this thermal image?
+171,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000282-2MjMENAnfGTqyT8dk.jpg,car,1,Count the cars in this scene.
+172,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000293-wbXutxiXqssH233m9.jpg,person,0,How many people can you see?
+173,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000293-wbXutxiXqssH233m9.jpg,car,1,What is the number of cars in this infrared frame?
+174,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000304-niGeWge7J4hKhTQPx.jpg,person,0,How many people are visible in this thermal image?
+175,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000304-niGeWge7J4hKhTQPx.jpg,car,1,How many cars are visible in this thermal image?
+176,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000315-xYEnKMkp7PeMXm2SQ.jpg,person,0,Count the people in this scene.
+177,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000315-xYEnKMkp7PeMXm2SQ.jpg,car,1,What is the number of cars in this infrared frame?
+178,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000326-QEYKFfhgL52MprH5S.jpg,person,0,Count the people in this scene.
+179,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000326-QEYKFfhgL52MprH5S.jpg,car,1,How many cars are visible in this thermal image?
+180,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000336-h3EFgWfx26oRhZCar.jpg,person,0,What is the number of people in this infrared frame?
+181,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000336-h3EFgWfx26oRhZCar.jpg,car,1,What is the number of cars in this infrared frame?
+182,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000347-MNX434w4XEt5gRjvy.jpg,person,0,Count the people in this scene.
+183,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000347-MNX434w4XEt5gRjvy.jpg,car,1,How many cars can you see?
+184,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000358-iZHWTyKkQ6kiMbv9c.jpg,person,0,What is the number of people in this infrared frame?
+185,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000358-iZHWTyKkQ6kiMbv9c.jpg,car,1,Count the cars in this scene.
+186,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000369-av4LDaF8bsixTbNub.jpg,person,0,How many people can you see?
+187,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000369-av4LDaF8bsixTbNub.jpg,car,1,Count the cars in this scene.
+188,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000380-mwnzqarcaxym5Ai4w.jpg,person,0,Count the people in this scene.
+189,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000380-mwnzqarcaxym5Ai4w.jpg,car,0,What is the number of cars in this infrared frame?
+190,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000391-2sXAztD4tqq2A5qoY.jpg,person,0,How many people are visible in this thermal image?
+191,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000391-2sXAztD4tqq2A5qoY.jpg,car,0,Count the cars in this scene.
+192,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000401-BfLqczi7DrdZRZx8j.jpg,person,0,Count the people in this scene.
+193,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000401-BfLqczi7DrdZRZx8j.jpg,car,0,How many cars can you see?
+194,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000412-SeXKEnafuvCQ9F4Qi.jpg,person,0,How many people can you see?
+195,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000412-SeXKEnafuvCQ9F4Qi.jpg,car,0,How many cars are visible in this thermal image?
+196,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000423-oNAWKutpChF2qxzAf.jpg,person,0,Count the people in this scene.
+197,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000423-oNAWKutpChF2qxzAf.jpg,car,0,What is the number of cars in this infrared frame?
+198,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000434-xWTJG8RfLmwDyxGNB.jpg,person,0,How many people are visible in this thermal image?
+199,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000434-xWTJG8RfLmwDyxGNB.jpg,car,0,Count the cars in this scene.
+200,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000445-29WoxRodX9zDjkMkh.jpg,person,0,Count the people in this scene.
+201,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000445-29WoxRodX9zDjkMkh.jpg,car,0,What is the number of cars in this infrared frame?
+202,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000455-LdREiaSvQsJ5Yzqaa.jpg,person,0,How many people can you see?
+203,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000455-LdREiaSvQsJ5Yzqaa.jpg,car,1,How many cars can you see?
+204,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000466-Tuej6KWjEt6YLnKMk.jpg,person,0,What is the number of people in this infrared frame?
+205,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000466-Tuej6KWjEt6YLnKMk.jpg,car,1,How many cars can you see?
+206,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000477-v8grhTriFFaci8aZu.jpg,person,0,How many people are visible in this thermal image?
+207,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000477-v8grhTriFFaci8aZu.jpg,car,1,What is the number of cars in this infrared frame?
+208,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000488-cjeQiHs6AnEB4zcvr.jpg,person,0,How many people can you see?
+209,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000488-cjeQiHs6AnEB4zcvr.jpg,car,1,What is the number of cars in this infrared frame?
+210,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000499-4g95pSW6mKhazr3J9.jpg,person,0,What is the number of people in this infrared frame?
+211,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000499-4g95pSW6mKhazr3J9.jpg,car,1,How many cars are visible in this thermal image?
+212,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000000-AtwgibtN2KNCuTyZd.jpg,person,3,How many people are visible in this thermal image?
+213,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000000-AtwgibtN2KNCuTyZd.jpg,car,5,Count the cars in this scene.
+214,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000005-ZovfSdQAdYrZxJGhv.jpg,person,3,How many people are visible in this thermal image?
+215,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000005-ZovfSdQAdYrZxJGhv.jpg,car,5,Count the cars in this scene.
+216,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000011-L3YtxKzEBhzx2Y3yE.jpg,person,3,Count the people in this scene.
+217,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000011-L3YtxKzEBhzx2Y3yE.jpg,car,5,Count the cars in this scene.
+218,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000017-WGCQyn6iSKbJA7oaA.jpg,person,3,Count the people in this scene.
+219,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000017-WGCQyn6iSKbJA7oaA.jpg,car,5,How many cars are visible in this thermal image?
+220,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000023-gjam63LCxRvytfkue.jpg,person,3,What is the number of people in this infrared frame?
+221,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000023-gjam63LCxRvytfkue.jpg,car,5,How many cars are visible in this thermal image?
+222,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000029-3daq6vgg4qPbTEtmt.jpg,person,3,What is the number of people in this infrared frame?
+223,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000029-3daq6vgg4qPbTEtmt.jpg,car,5,What is the number of cars in this infrared frame?
+224,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000035-5Dnjs57YfscpKj8An.jpg,person,3,How many people are visible in this thermal image?
+225,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000035-5Dnjs57YfscpKj8An.jpg,car,5,Count the cars in this scene.
+226,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000041-cehfSXaNw6RfNyvBp.jpg,person,3,How many people can you see?
+227,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000041-cehfSXaNw6RfNyvBp.jpg,car,5,How many cars are visible in this thermal image?
+228,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000047-yiafE6z9N5PtfHnSH.jpg,person,3,How many people are visible in this thermal image?
+229,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000047-yiafE6z9N5PtfHnSH.jpg,car,5,What is the number of cars in this infrared frame?
+230,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000053-3DtD28HJ4uGDaEcAS.jpg,person,3,What is the number of people in this infrared frame?
+231,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000053-3DtD28HJ4uGDaEcAS.jpg,car,5,How many cars are visible in this thermal image?
+232,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000059-hY7B5y9Frdi5FauHJ.jpg,person,3,How many people can you see?
+233,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000059-hY7B5y9Frdi5FauHJ.jpg,car,5,How many cars can you see?
+234,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000065-vdQ8oPr9nJaTQaFPG.jpg,person,3,How many people can you see?
+235,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000065-vdQ8oPr9nJaTQaFPG.jpg,car,5,How many cars are visible in this thermal image?
+236,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000071-8aQx3wMxCSRYZc4p8.jpg,person,3,Count the people in this scene.
+237,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000071-8aQx3wMxCSRYZc4p8.jpg,car,5,What is the number of cars in this infrared frame?
+238,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000077-ZWrGMnvuyKQBRyx2T.jpg,person,3,How many people are visible in this thermal image?
+239,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000077-ZWrGMnvuyKQBRyx2T.jpg,car,5,Count the cars in this scene.
+240,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000083-QZdmCvFEbWu7P94aB.jpg,person,3,How many people can you see?
+241,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000083-QZdmCvFEbWu7P94aB.jpg,car,5,How many cars are visible in this thermal image?
+242,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000089-yNySGdPrfDFTEzffv.jpg,person,3,How many people are visible in this thermal image?
+243,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000089-yNySGdPrfDFTEzffv.jpg,car,5,Count the cars in this scene.
+244,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000095-v9cvpt3dntMRYPYf2.jpg,person,3,How many people are visible in this thermal image?
+245,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000095-v9cvpt3dntMRYPYf2.jpg,car,5,How many cars can you see?
+246,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000101-EhNDT9f7dKNqLqsoi.jpg,person,3,How many people are visible in this thermal image?
+247,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000101-EhNDT9f7dKNqLqsoi.jpg,car,5,What is the number of cars in this infrared frame?
+248,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000107-oHxznHuLSdKQidwyc.jpg,person,3,How many people can you see?
+249,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000107-oHxznHuLSdKQidwyc.jpg,car,5,How many cars are visible in this thermal image?
+250,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000113-AKgE2via2krv3ANmE.jpg,person,3,Count the people in this scene.
+251,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000113-AKgE2via2krv3ANmE.jpg,car,5,What is the number of cars in this infrared frame?
+252,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000118-39pEBtBaYgfvWyva2.jpg,person,3,How many people can you see?
+253,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000118-39pEBtBaYgfvWyva2.jpg,car,5,What is the number of cars in this infrared frame?
+254,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000124-wuTT4nLbN58NNQGCz.jpg,person,3,How many people are visible in this thermal image?
+255,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000124-wuTT4nLbN58NNQGCz.jpg,car,5,Count the cars in this scene.
+256,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000130-9LGG4coavpHovDZvJ.jpg,person,3,How many people can you see?
+257,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000130-9LGG4coavpHovDZvJ.jpg,car,5,Count the cars in this scene.
+258,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000136-GQajiBYk6bDesJjWk.jpg,person,3,How many people are visible in this thermal image?
+259,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000136-GQajiBYk6bDesJjWk.jpg,car,5,Count the cars in this scene.
+260,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000142-dyMzKcPwHd4yMua6n.jpg,person,3,What is the number of people in this infrared frame?
+261,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000142-dyMzKcPwHd4yMua6n.jpg,car,5,How many cars can you see?
+262,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000148-zQidGFgSLigWLc4hg.jpg,person,3,What is the number of people in this infrared frame?
+263,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000148-zQidGFgSLigWLc4hg.jpg,car,5,How many cars can you see?
+264,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000154-kLXfeyhYduhh2xcGJ.jpg,person,3,How many people can you see?
+265,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000154-kLXfeyhYduhh2xcGJ.jpg,car,5,Count the cars in this scene.
+266,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000160-MaJywfgKcPbsBjrb4.jpg,person,3,Count the people in this scene.
+267,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000160-MaJywfgKcPbsBjrb4.jpg,car,5,How many cars are visible in this thermal image?
+268,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000166-YRiDvEDNTv8irYcJf.jpg,person,3,How many people can you see?
+269,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000166-YRiDvEDNTv8irYcJf.jpg,car,5,What is the number of cars in this infrared frame?
+270,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000172-okJjAp2jw3nfJ2XZN.jpg,person,3,What is the number of people in this infrared frame?
+271,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000172-okJjAp2jw3nfJ2XZN.jpg,car,5,Count the cars in this scene.
+272,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000178-bY522EhZkXWeBBj2C.jpg,person,3,Count the people in this scene.
+273,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000178-bY522EhZkXWeBBj2C.jpg,car,5,How many cars can you see?
+274,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000184-YgMdNk2emmuXYts6a.jpg,person,3,Count the people in this scene.
+275,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000184-YgMdNk2emmuXYts6a.jpg,car,5,What is the number of cars in this infrared frame?
+276,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000190-cx2Csuyt7RjvCqBWN.jpg,person,3,Count the people in this scene.
+277,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000190-cx2Csuyt7RjvCqBWN.jpg,car,5,What is the number of cars in this infrared frame?
+278,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000196-ztQcsPbfaR7PERTT8.jpg,person,3,What is the number of people in this infrared frame?
+279,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000196-ztQcsPbfaR7PERTT8.jpg,car,5,What is the number of cars in this infrared frame?
+280,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000202-bpjfxc3C28nsRmwNZ.jpg,person,3,What is the number of people in this infrared frame?
+281,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000202-bpjfxc3C28nsRmwNZ.jpg,car,5,Count the cars in this scene.
+282,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000208-gLs8GhpqQDmdK559y.jpg,person,3,What is the number of people in this infrared frame?
+283,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000208-gLs8GhpqQDmdK559y.jpg,car,5,How many cars are visible in this thermal image?
+284,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000214-XiybhsZpLSaWcHW4X.jpg,person,3,How many people are visible in this thermal image?
+285,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000214-XiybhsZpLSaWcHW4X.jpg,car,5,How many cars are visible in this thermal image?
+286,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000220-TFyDPk6FqmZjmQFBo.jpg,person,3,How many people are visible in this thermal image?
+287,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000220-TFyDPk6FqmZjmQFBo.jpg,car,5,How many cars can you see?
+288,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006393-4CmWLRiGKdE4y8qdq.jpg,person,2,Count the people in this scene.
+289,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006393-4CmWLRiGKdE4y8qdq.jpg,car,8,How many cars are visible in this thermal image?
+290,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006404-ePuRKeGLbxDY6TcQ2.jpg,person,2,What is the number of people in this infrared frame?
+291,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006404-ePuRKeGLbxDY6TcQ2.jpg,car,8,What is the number of cars in this infrared frame?
+292,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006415-Q4HikkkQme5wALKQz.jpg,person,2,What is the number of people in this infrared frame?
+293,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006415-Q4HikkkQme5wALKQz.jpg,car,11,Count the cars in this scene.
+294,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006426-Zie9sSmbTJqMcjHj8.jpg,person,3,What is the number of people in this infrared frame?
+295,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006426-Zie9sSmbTJqMcjHj8.jpg,car,12,How many cars are visible in this thermal image?
+296,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006438-He8ZRgfP62YaxgoP2.jpg,person,2,How many people are visible in this thermal image?
+297,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006438-He8ZRgfP62YaxgoP2.jpg,car,9,How many cars can you see?
+298,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006449-7SwgeYWSC9JxYt9aL.jpg,person,2,How many people are visible in this thermal image?
+299,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006449-7SwgeYWSC9JxYt9aL.jpg,car,8,How many cars can you see?
+300,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006460-veG3Sb3eKjgh5M35C.jpg,person,2,Count the people in this scene.
+301,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006460-veG3Sb3eKjgh5M35C.jpg,car,8,How many cars are visible in this thermal image?
+302,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006471-KK27K9Ce9uWCkHxrp.jpg,person,2,What is the number of people in this infrared frame?
+303,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006471-KK27K9Ce9uWCkHxrp.jpg,car,10,What is the number of cars in this infrared frame?
+304,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006483-7zyRW5ZTaHBJrYTF2.jpg,person,2,How many people can you see?
+305,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006483-7zyRW5ZTaHBJrYTF2.jpg,car,10,How many cars can you see?
+306,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006494-aCGBrecJaYCoZi2x4.jpg,person,2,How many people can you see?
+307,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006494-aCGBrecJaYCoZi2x4.jpg,car,8,What is the number of cars in this infrared frame?
+308,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006505-x9KMCKzNpGAskwWCK.jpg,person,2,How many people are visible in this thermal image?
+309,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006505-x9KMCKzNpGAskwWCK.jpg,car,7,How many cars can you see?
+310,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006516-bC4eyTMbJ52GtjMTb.jpg,person,3,What is the number of people in this infrared frame?
+311,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006516-bC4eyTMbJ52GtjMTb.jpg,car,7,How many cars are visible in this thermal image?
+312,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006528-8JsWTYSu2ASLAqkXh.jpg,person,2,How many people can you see?
+313,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006528-8JsWTYSu2ASLAqkXh.jpg,car,8,What is the number of cars in this infrared frame?
+314,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006539-keKQMbNSMM7qoXQzW.jpg,person,2,How many people are visible in this thermal image?
+315,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006539-keKQMbNSMM7qoXQzW.jpg,car,8,How many cars can you see?
+316,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006550-ZSusjmvTHfXtH8cvN.jpg,person,3,How many people can you see?
+317,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006550-ZSusjmvTHfXtH8cvN.jpg,car,11,How many cars can you see?
+318,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007813-eqbiL8R9zBBT6Fgw8.jpg,person,3,How many people are visible in this thermal image?
+319,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007813-eqbiL8R9zBBT6Fgw8.jpg,car,17,Count the cars in this scene.
+320,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007825-2oxLEyh7WBP6qeXAi.jpg,person,6,What is the number of people in this infrared frame?
+321,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007825-2oxLEyh7WBP6qeXAi.jpg,car,14,Count the cars in this scene.
+322,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007836-PDLk3aQpwhxguPEWd.jpg,person,6,Count the people in this scene.
+323,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007836-PDLk3aQpwhxguPEWd.jpg,car,12,How many cars are visible in this thermal image?
+324,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007847-D9fbz8swNBRcqc4aw.jpg,person,4,Count the people in this scene.
+325,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007847-D9fbz8swNBRcqc4aw.jpg,car,15,What is the number of cars in this infrared frame?
+326,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007859-EYJmoGpCLywyTXGJ3.jpg,person,7,What is the number of people in this infrared frame?
+327,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007859-EYJmoGpCLywyTXGJ3.jpg,car,14,Count the cars in this scene.
+328,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007870-JfatdCmt6pwwvkdhB.jpg,person,8,How many people are visible in this thermal image?
+329,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007870-JfatdCmt6pwwvkdhB.jpg,car,13,How many cars can you see?
+330,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007881-77XAS4q8Li6viGt7s.jpg,person,8,Count the people in this scene.
+331,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007881-77XAS4q8Li6viGt7s.jpg,car,11,How many cars are visible in this thermal image?
+332,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007892-RRSMc9XhxZuETsegM.jpg,person,6,What is the number of people in this infrared frame?
+333,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007892-RRSMc9XhxZuETsegM.jpg,car,12,How many cars can you see?
+334,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007904-2AgDcwKypTSwnj8WS.jpg,person,6,What is the number of people in this infrared frame?
+335,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007904-2AgDcwKypTSwnj8WS.jpg,car,11,How many cars can you see?
+336,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007915-9rag3nGgXRoQnxNiG.jpg,person,8,How many people are visible in this thermal image?
+337,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007915-9rag3nGgXRoQnxNiG.jpg,car,13,Count the cars in this scene.
+338,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007926-WgL29tSm5SbmPJbHK.jpg,person,8,Count the people in this scene.
+339,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007926-WgL29tSm5SbmPJbHK.jpg,car,15,Count the cars in this scene.
+340,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007937-tec6iMui4YBdjZhDZ.jpg,person,8,How many people can you see?
+341,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007937-tec6iMui4YBdjZhDZ.jpg,car,16,How many cars can you see?
+342,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007949-NLw5S5GHhkTRPGKxS.jpg,person,8,What is the number of people in this infrared frame?
+343,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007949-NLw5S5GHhkTRPGKxS.jpg,car,12,Count the cars in this scene.
+344,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007960-q7SdNoWZGWcDxSi9Q.jpg,person,7,How many people can you see?
+345,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007960-q7SdNoWZGWcDxSi9Q.jpg,car,11,What is the number of cars in this infrared frame?
+346,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007971-BcroPA6Jc6wxYMowQ.jpg,person,7,How many people are visible in this thermal image?
+347,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007971-BcroPA6Jc6wxYMowQ.jpg,car,12,How many cars can you see?
+348,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007982-d3MnDkA3TGGPsDZRs.jpg,person,6,How many people are visible in this thermal image?
+349,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007982-d3MnDkA3TGGPsDZRs.jpg,car,12,Count the cars in this scene.
+350,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007994-hndi8sYejMGErcPXG.jpg,person,6,What is the number of people in this infrared frame?
+351,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007994-hndi8sYejMGErcPXG.jpg,car,12,How many cars can you see?
+352,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008005-HC9Ddxy4eneQnwkgL.jpg,person,4,What is the number of people in this infrared frame?
+353,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008005-HC9Ddxy4eneQnwkgL.jpg,car,7,How many cars can you see?
+354,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008016-hEgoZGg9DPmeK7pw7.jpg,person,5,What is the number of people in this infrared frame?
+355,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008016-hEgoZGg9DPmeK7pw7.jpg,car,8,Count the cars in this scene.
+356,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008027-EQ7pqBx5pveL2yp5t.jpg,person,5,What is the number of people in this infrared frame?
+357,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008027-EQ7pqBx5pveL2yp5t.jpg,car,7,What is the number of cars in this infrared frame?
+358,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008039-vWEgLmzegzFikYcuL.jpg,person,4,What is the number of people in this infrared frame?
+359,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008039-vWEgLmzegzFikYcuL.jpg,car,7,Count the cars in this scene.
+360,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008050-Whcw3uAoFHvo4jfpd.jpg,person,4,How many people are visible in this thermal image?
+361,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008050-Whcw3uAoFHvo4jfpd.jpg,car,10,What is the number of cars in this infrared frame?
+362,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008061-Sa2Ri6bDr9yS5AudG.jpg,person,3,Count the people in this scene.
+363,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008061-Sa2Ri6bDr9yS5AudG.jpg,car,12,What is the number of cars in this infrared frame?
+364,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000000-6BoyMAftA5NWgPSvN.jpg,person,5,Count the people in this scene.
+365,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000000-6BoyMAftA5NWgPSvN.jpg,car,18,How many cars are visible in this thermal image?
+366,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000027-zYiAfrMZvrYSGkGbn.jpg,person,3,Count the people in this scene.
+367,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000027-zYiAfrMZvrYSGkGbn.jpg,car,18,How many cars are visible in this thermal image?
+368,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000055-2MFM7cavYhHHcn9Sn.jpg,person,7,What is the number of people in this infrared frame?
+369,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000055-2MFM7cavYhHHcn9Sn.jpg,car,14,How many cars can you see?
+370,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000083-YMFAQcKeRdXjqbYf6.jpg,person,7,Count the people in this scene.
+371,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000083-YMFAQcKeRdXjqbYf6.jpg,car,15,Count the cars in this scene.
+372,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000111-znTfzFbp87YKP7o7k.jpg,person,8,Count the people in this scene.
+373,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000111-znTfzFbp87YKP7o7k.jpg,car,12,How many cars are visible in this thermal image?
+374,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000139-mtGisJzmuGtevo7Mh.jpg,person,9,What is the number of people in this infrared frame?
+375,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000139-mtGisJzmuGtevo7Mh.jpg,car,11,Count the cars in this scene.
+376,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000167-ZcBtCcXghwgEDhLY3.jpg,person,9,How many people can you see?
+377,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000167-ZcBtCcXghwgEDhLY3.jpg,car,10,Count the cars in this scene.
+378,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000195-sHtmvMjGiptpkfNZz.jpg,person,9,How many people are visible in this thermal image?
+379,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000195-sHtmvMjGiptpkfNZz.jpg,car,12,How many cars can you see?
+380,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000223-QGJfg3cSWcSMpbpea.jpg,person,9,Count the people in this scene.
+381,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000223-QGJfg3cSWcSMpbpea.jpg,car,12,What is the number of cars in this infrared frame?
+382,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000251-ESY7KpuQ9ZAHi3vFX.jpg,person,10,How many people are visible in this thermal image?
+383,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000251-ESY7KpuQ9ZAHi3vFX.jpg,car,11,Count the cars in this scene.
+384,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000279-BuHM3HZxiKGGXGNLL.jpg,person,11,Count the people in this scene.
+385,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000279-BuHM3HZxiKGGXGNLL.jpg,car,13,What is the number of cars in this infrared frame?
+386,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000307-AsQY3WixPvGAv8toD.jpg,person,11,How many people can you see?
+387,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000307-AsQY3WixPvGAv8toD.jpg,car,17,How many cars can you see?
+388,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000335-W6LbNaqj7tMcpo35f.jpg,person,9,What is the number of people in this infrared frame?
+389,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000335-W6LbNaqj7tMcpo35f.jpg,car,16,What is the number of cars in this infrared frame?
+390,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000362-GX9iyWEkRov89vhFC.jpg,person,9,How many people can you see?
+391,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000362-GX9iyWEkRov89vhFC.jpg,car,17,What is the number of cars in this infrared frame?
+392,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000390-zBRqhLFYQep3rWbCE.jpg,person,10,How many people are visible in this thermal image?
+393,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000390-zBRqhLFYQep3rWbCE.jpg,car,18,What is the number of cars in this infrared frame?
+394,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000418-B3rDSNMAyTB4y7bqH.jpg,person,9,What is the number of people in this infrared frame?
+395,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000418-B3rDSNMAyTB4y7bqH.jpg,car,17,How many cars are visible in this thermal image?
+396,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000716-pwc574wGyierqqtkc.jpg,person,9,How many people can you see?
+397,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000716-pwc574wGyierqqtkc.jpg,car,12,How many cars are visible in this thermal image?
+398,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000744-KTPBtb4mgctWNFGpi.jpg,person,12,How many people can you see?
+399,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000744-KTPBtb4mgctWNFGpi.jpg,car,15,Count the cars in this scene.
+400,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000772-xWnQ2oeSntrioWZ3a.jpg,person,14,Count the people in this scene.
+401,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000772-xWnQ2oeSntrioWZ3a.jpg,car,15,What is the number of cars in this infrared frame?
+402,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000800-4YsHBXG76s5KQNChw.jpg,person,11,How many people are visible in this thermal image?
+403,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000800-4YsHBXG76s5KQNChw.jpg,car,12,What is the number of cars in this infrared frame?
+404,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000828-FwbvMgBBPijaWn7Sd.jpg,person,8,How many people can you see?
+405,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000828-FwbvMgBBPijaWn7Sd.jpg,car,13,Count the cars in this scene.
+406,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000856-LRJmEApBoC7BFtztR.jpg,person,6,How many people are visible in this thermal image?
+407,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000856-LRJmEApBoC7BFtztR.jpg,car,16,How many cars are visible in this thermal image?
+408,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000884-xnuvaQjJDXvbTqTGe.jpg,person,5,How many people can you see?
+409,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000884-xnuvaQjJDXvbTqTGe.jpg,car,17,How many cars are visible in this thermal image?
+410,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000912-QwP9oZ2b3doSJdAr5.jpg,person,5,How many people can you see?
+411,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000912-QwP9oZ2b3doSJdAr5.jpg,car,16,Count the cars in this scene.
+412,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001117-Bc4eha2CpWHG9oktn.jpg,person,12,Count the people in this scene.
+413,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001117-Bc4eha2CpWHG9oktn.jpg,car,16,How many cars are visible in this thermal image?
+414,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001144-mdj6PF5zzTWKep6iX.jpg,person,11,Count the people in this scene.
+415,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001144-mdj6PF5zzTWKep6iX.jpg,car,16,Count the cars in this scene.
+416,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001172-e2Aaa5ayQ3DE3wWao.jpg,person,7,How many people can you see?
+417,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001172-e2Aaa5ayQ3DE3wWao.jpg,car,16,Count the cars in this scene.
+418,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001200-L9GkmZ6uSpwR7yNsn.jpg,person,10,How many people can you see?
+419,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001200-L9GkmZ6uSpwR7yNsn.jpg,car,15,Count the cars in this scene.
+420,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001228-8wx5RZ7BDzaNeugc5.jpg,person,8,How many people can you see?
+421,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001228-8wx5RZ7BDzaNeugc5.jpg,car,16,How many cars are visible in this thermal image?
+422,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001256-CmL59Ax6wCYzvFKrv.jpg,person,10,Count the people in this scene.
+423,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001256-CmL59Ax6wCYzvFKrv.jpg,car,18,How many cars are visible in this thermal image?
+424,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001284-SCgyeJMwR9Xv2qTPz.jpg,person,12,What is the number of people in this infrared frame?
+425,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001284-SCgyeJMwR9Xv2qTPz.jpg,car,17,How many cars can you see?
+426,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001312-NfTb7WJKj5Tcvk9Kt.jpg,person,14,Count the people in this scene.
+427,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001312-NfTb7WJKj5Tcvk9Kt.jpg,car,17,Count the cars in this scene.
+428,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001340-JmZktxNunjDkXx4ue.jpg,person,11,Count the people in this scene.
+429,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001340-JmZktxNunjDkXx4ue.jpg,car,17,What is the number of cars in this infrared frame?
+430,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001368-vcLW39W3tiwA5NnXB.jpg,person,10,What is the number of people in this infrared frame?
+431,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001368-vcLW39W3tiwA5NnXB.jpg,car,14,Count the cars in this scene.
+432,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001396-ZvR2BmFv9um2FW65w.jpg,person,6,How many people are visible in this thermal image?
+433,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001396-ZvR2BmFv9um2FW65w.jpg,car,17,How many cars can you see?
+434,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001424-QRBC25LrdpLBtsza8.jpg,person,6,How many people can you see?
+435,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001424-QRBC25LrdpLBtsza8.jpg,car,17,Count the cars in this scene.
+436,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001452-iLfefQpHa4TjW9KHt.jpg,person,7,What is the number of people in this infrared frame?
+437,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001452-iLfefQpHa4TjW9KHt.jpg,car,16,How many cars are visible in this thermal image?
+438,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000300-b8o6DWWdxnb7WSnLP.jpg,person,0,How many people are visible in this thermal image?
+439,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000300-b8o6DWWdxnb7WSnLP.jpg,car,2,How many cars can you see?
+440,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000314-F6o8pnNhGEsDTGt8H.jpg,person,0,How many people are visible in this thermal image?
+441,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000314-F6o8pnNhGEsDTGt8H.jpg,car,2,How many cars are visible in this thermal image?
+442,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000329-95DGrhAqsaMWEd3kZ.jpg,person,0,How many people are visible in this thermal image?
+443,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000329-95DGrhAqsaMWEd3kZ.jpg,car,3,How many cars are visible in this thermal image?
+444,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000343-Gqqo8oZrko4wJtH9D.jpg,person,0,Count the people in this scene.
+445,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000343-Gqqo8oZrko4wJtH9D.jpg,car,3,What is the number of cars in this infrared frame?
+446,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000358-XgCJqzN3cQC8N45Eq.jpg,person,0,How many people are visible in this thermal image?
+447,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000358-XgCJqzN3cQC8N45Eq.jpg,car,3,What is the number of cars in this infrared frame?
+448,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000372-K6i5Jsepp8ApHaBFG.jpg,person,0,How many people can you see?
+449,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000372-K6i5Jsepp8ApHaBFG.jpg,car,3,Count the cars in this scene.
+450,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000387-nA5wQ4KRxHHr7nDBM.jpg,person,0,What is the number of people in this infrared frame?
+451,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000387-nA5wQ4KRxHHr7nDBM.jpg,car,3,Count the cars in this scene.
+452,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000402-xC9pgAmNpohbXSumD.jpg,person,0,Count the people in this scene.
+453,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000402-xC9pgAmNpohbXSumD.jpg,car,3,How many cars can you see?
+454,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000416-YMsuLgnxPwuwBcfz5.jpg,person,0,How many people are visible in this thermal image?
+455,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000416-YMsuLgnxPwuwBcfz5.jpg,car,3,What is the number of cars in this infrared frame?
+456,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000431-6cGa2vf6G5AdcgqEj.jpg,person,0,How many people are visible in this thermal image?
+457,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000431-6cGa2vf6G5AdcgqEj.jpg,car,3,What is the number of cars in this infrared frame?
+458,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000445-cwNni6ufA9TeoccRr.jpg,person,0,What is the number of people in this infrared frame?
+459,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000445-cwNni6ufA9TeoccRr.jpg,car,3,How many cars can you see?
+460,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000460-nPNoxErvbaf4SJ4pi.jpg,person,0,How many people can you see?
+461,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000460-nPNoxErvbaf4SJ4pi.jpg,car,2,Count the cars in this scene.
+462,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000475-epFvSDB3v7M7N9kiD.jpg,person,0,Count the people in this scene.
+463,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000475-epFvSDB3v7M7N9kiD.jpg,car,2,How many cars are visible in this thermal image?
+464,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000489-tgh4d5PLFzDTjXDkY.jpg,person,0,Count the people in this scene.
+465,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000489-tgh4d5PLFzDTjXDkY.jpg,car,2,How many cars are visible in this thermal image?
+466,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000504-PDpuWZ8PYE9Dg2TAC.jpg,person,0,How many people can you see?
+467,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000504-PDpuWZ8PYE9Dg2TAC.jpg,car,2,Count the cars in this scene.
+468,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000518-QRZhQ5SfFNRY5jm78.jpg,person,0,What is the number of people in this infrared frame?
+469,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000518-QRZhQ5SfFNRY5jm78.jpg,car,2,How many cars can you see?
+470,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000533-KpqGYgSXQc6iMok6a.jpg,person,0,How many people are visible in this thermal image?
+471,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000533-KpqGYgSXQc6iMok6a.jpg,car,2,Count the cars in this scene.
+472,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000548-buMd9ntYpWCuimtm3.jpg,person,0,How many people are visible in this thermal image?
+473,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000548-buMd9ntYpWCuimtm3.jpg,car,2,How many cars are visible in this thermal image?
+474,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000562-5v9asixLpe28LEaCQ.jpg,person,0,Count the people in this scene.
+475,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000562-5v9asixLpe28LEaCQ.jpg,car,2,How many cars are visible in this thermal image?
+476,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000577-vuZ2mGrpNhCZtPuyG.jpg,person,0,How many people are visible in this thermal image?
+477,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000577-vuZ2mGrpNhCZtPuyG.jpg,car,2,What is the number of cars in this infrared frame?
+478,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000591-9TkCrRqyEJatP9exX.jpg,person,0,How many people can you see?
+479,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000591-9TkCrRqyEJatP9exX.jpg,car,2,How many cars can you see?
+480,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000606-KSnqqrCFMqnbcfuNo.jpg,person,0,Count the people in this scene.
+481,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000606-KSnqqrCFMqnbcfuNo.jpg,car,1,How many cars can you see?
+482,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000621-S2icEgW2AW5fzrych.jpg,person,0,How many people are visible in this thermal image?
+483,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000621-S2icEgW2AW5fzrych.jpg,car,1,How many cars are visible in this thermal image?
+484,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000635-ue2nFWmpZC9A8aaYd.jpg,person,0,What is the number of people in this infrared frame?
+485,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000635-ue2nFWmpZC9A8aaYd.jpg,car,1,What is the number of cars in this infrared frame?
+486,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000650-Qyt79x8SvYHboeyng.jpg,person,0,What is the number of people in this infrared frame?
+487,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000650-Qyt79x8SvYHboeyng.jpg,car,1,What is the number of cars in this infrared frame?
+488,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000664-97vkhamhdao9FoFJB.jpg,person,0,How many people are visible in this thermal image?
+489,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000664-97vkhamhdao9FoFJB.jpg,car,1,Count the cars in this scene.
+490,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000679-3ShhHv6syoLvgBZFz.jpg,person,0,What is the number of people in this infrared frame?
+491,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000679-3ShhHv6syoLvgBZFz.jpg,car,3,What is the number of cars in this infrared frame?
+492,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000694-x85a8swmh7fzjEbzx.jpg,person,0,How many people are visible in this thermal image?
+493,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000694-x85a8swmh7fzjEbzx.jpg,car,3,Count the cars in this scene.
+494,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000708-6bwJ3MLRWMsAubx7q.jpg,person,0,How many people are visible in this thermal image?
+495,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000708-6bwJ3MLRWMsAubx7q.jpg,car,3,What is the number of cars in this infrared frame?
+496,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000723-LDeJDyMdnqTYG6ALL.jpg,person,0,How many people are visible in this thermal image?
+497,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000723-LDeJDyMdnqTYG6ALL.jpg,car,3,Count the cars in this scene.
+498,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000737-zhMRsnYeEeYaHx3kz.jpg,person,0,Count the people in this scene.
+499,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000737-zhMRsnYeEeYaHx3kz.jpg,car,3,How many cars are visible in this thermal image?
+500,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000752-HwcMYJRrmGWcruAqw.jpg,person,0,How many people can you see?
+501,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000752-HwcMYJRrmGWcruAqw.jpg,car,4,Count the cars in this scene.
+502,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000767-mzfRthG2uqoSbAd4d.jpg,person,0,How many people are visible in this thermal image?
+503,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000767-mzfRthG2uqoSbAd4d.jpg,car,4,How many cars are visible in this thermal image?
+504,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000781-jaQmFybCeGLcbnR8E.jpg,person,0,How many people are visible in this thermal image?
+505,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000781-jaQmFybCeGLcbnR8E.jpg,car,4,What is the number of cars in this infrared frame?
+506,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000796-WLcWwGkQSvXPznKou.jpg,person,0,How many people are visible in this thermal image?
+507,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000796-WLcWwGkQSvXPznKou.jpg,car,4,How many cars are visible in this thermal image?
+508,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000810-YXi3wFm6vfmzAD5zJ.jpg,person,0,How many people can you see?
+509,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000810-YXi3wFm6vfmzAD5zJ.jpg,car,4,How many cars can you see?
+510,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000825-cpTRiMoRdN378FQ3d.jpg,person,0,What is the number of people in this infrared frame?
+511,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000825-cpTRiMoRdN378FQ3d.jpg,car,4,Count the cars in this scene.
+512,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000000-YeeGN5jaSv8jwh2ki.jpg,person,0,What is the number of people in this infrared frame?
+513,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000000-YeeGN5jaSv8jwh2ki.jpg,car,12,How many cars are visible in this thermal image?
+514,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000015-kZAYd4GtHybBkYeTw.jpg,person,0,What is the number of people in this infrared frame?
+515,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000015-kZAYd4GtHybBkYeTw.jpg,car,11,Count the cars in this scene.
+516,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000030-hJwvkMT7D3uoCPNov.jpg,person,0,What is the number of people in this infrared frame?
+517,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000030-hJwvkMT7D3uoCPNov.jpg,car,13,What is the number of cars in this infrared frame?
+518,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000045-Ce5PpNk5SY3E7vKtv.jpg,person,0,Count the people in this scene.
+519,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000045-Ce5PpNk5SY3E7vKtv.jpg,car,14,How many cars can you see?
+520,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000061-nCBnsqqENAFFSvC9E.jpg,person,0,What is the number of people in this infrared frame?
+521,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000061-nCBnsqqENAFFSvC9E.jpg,car,13,What is the number of cars in this infrared frame?
+522,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000076-cijAJahrE732WHBss.jpg,person,0,Count the people in this scene.
+523,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000076-cijAJahrE732WHBss.jpg,car,15,What is the number of cars in this infrared frame?
+524,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000091-38fBno58ng3iqndMt.jpg,person,0,Count the people in this scene.
+525,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000091-38fBno58ng3iqndMt.jpg,car,16,Count the cars in this scene.
+526,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000106-MfMFz4HTKQGntgfqh.jpg,person,0,How many people are visible in this thermal image?
+527,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000106-MfMFz4HTKQGntgfqh.jpg,car,17,How many cars are visible in this thermal image?
+528,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000122-MxDsdZ4gyAoCKJpLo.jpg,person,0,How many people can you see?
+529,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000122-MxDsdZ4gyAoCKJpLo.jpg,car,15,Count the cars in this scene.
+530,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000137-pBfxDymoqaAAZTNYW.jpg,person,0,How many people can you see?
+531,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000137-pBfxDymoqaAAZTNYW.jpg,car,14,How many cars can you see?
+532,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000152-73DPLDMZrnZkpiEX3.jpg,person,0,How many people are visible in this thermal image?
+533,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000152-73DPLDMZrnZkpiEX3.jpg,car,14,How many cars can you see?
+534,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000167-3iZFqQbbgWb6i6Rxv.jpg,person,0,How many people can you see?
+535,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000167-3iZFqQbbgWb6i6Rxv.jpg,car,14,How many cars are visible in this thermal image?
+536,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000183-wtvwKL33qBDCpQaxw.jpg,person,0,Count the people in this scene.
+537,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000183-wtvwKL33qBDCpQaxw.jpg,car,15,How many cars are visible in this thermal image?
+538,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000198-ySfpAAEYx4xG3hLNS.jpg,person,0,How many people are visible in this thermal image?
+539,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000198-ySfpAAEYx4xG3hLNS.jpg,car,14,Count the cars in this scene.
+540,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000213-KbeG9fT9uzn2AmS7j.jpg,person,0,How many people are visible in this thermal image?
+541,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000213-KbeG9fT9uzn2AmS7j.jpg,car,13,How many cars are visible in this thermal image?
+542,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000229-fyRait9DvB4dXhBwp.jpg,person,0,How many people are visible in this thermal image?
+543,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000229-fyRait9DvB4dXhBwp.jpg,car,12,How many cars are visible in this thermal image?
+544,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000244-xf3Qpgg5FnTyRFXMq.jpg,person,0,How many people are visible in this thermal image?
+545,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000244-xf3Qpgg5FnTyRFXMq.jpg,car,12,Count the cars in this scene.
+546,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000259-zuASWuNqXgk5httzz.jpg,person,0,How many people are visible in this thermal image?
+547,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000259-zuASWuNqXgk5httzz.jpg,car,13,How many cars can you see?
+548,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000274-qp74YN5Dr5NZZrtZY.jpg,person,0,What is the number of people in this infrared frame?
+549,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000274-qp74YN5Dr5NZZrtZY.jpg,car,14,How many cars can you see?
+550,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000290-cHGonr8btirGfTumF.jpg,person,0,Count the people in this scene.
+551,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000290-cHGonr8btirGfTumF.jpg,car,14,How many cars are visible in this thermal image?
+552,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000305-nWpzgmtQfr3dtZnge.jpg,person,0,Count the people in this scene.
+553,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000305-nWpzgmtQfr3dtZnge.jpg,car,11,What is the number of cars in this infrared frame?
+554,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000320-JiZ2hHQwWhvqQnJNp.jpg,person,0,Count the people in this scene.
+555,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000320-JiZ2hHQwWhvqQnJNp.jpg,car,10,How many cars are visible in this thermal image?
+556,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000335-xQ4MNjseJFCoJxB3r.jpg,person,0,How many people can you see?
+557,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000335-xQ4MNjseJFCoJxB3r.jpg,car,12,Count the cars in this scene.
+558,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000351-LsW8Cy9x99yRoRXdN.jpg,person,0,Count the people in this scene.
+559,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000351-LsW8Cy9x99yRoRXdN.jpg,car,9,How many cars can you see?
+560,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000366-H4NCTFgxmoc6m8C4K.jpg,person,0,Count the people in this scene.
+561,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000366-H4NCTFgxmoc6m8C4K.jpg,car,10,How many cars can you see?
+562,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000381-5ssZqGoMQuwghk4vW.jpg,person,0,Count the people in this scene.
+563,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000381-5ssZqGoMQuwghk4vW.jpg,car,10,How many cars can you see?
+564,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000397-xnB2fjYrz3Go3udw5.jpg,person,0,How many people are visible in this thermal image?
+565,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000397-xnB2fjYrz3Go3udw5.jpg,car,10,How many cars can you see?
+566,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000412-6evGwNypcRyaa6QTh.jpg,person,0,What is the number of people in this infrared frame?
+567,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000412-6evGwNypcRyaa6QTh.jpg,car,13,Count the cars in this scene.
+568,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000427-q3hXqRd8E44Y3aEr8.jpg,person,0,How many people are visible in this thermal image?
+569,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000427-q3hXqRd8E44Y3aEr8.jpg,car,13,What is the number of cars in this infrared frame?
+570,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000442-Mr3rTJPGat58voK4x.jpg,person,0,How many people can you see?
+571,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000442-Mr3rTJPGat58voK4x.jpg,car,12,What is the number of cars in this infrared frame?
+572,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000458-4TuCZRqaYjPcuMsAd.jpg,person,0,How many people can you see?
+573,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000458-4TuCZRqaYjPcuMsAd.jpg,car,11,How many cars are visible in this thermal image?
+574,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000473-WWobz6GqXgamkXxKn.jpg,person,0,How many people are visible in this thermal image?
+575,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000473-WWobz6GqXgamkXxKn.jpg,car,13,How many cars can you see?
+576,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000488-L3XPS8dEraigcivCK.jpg,person,0,How many people can you see?
+577,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000488-L3XPS8dEraigcivCK.jpg,car,12,Count the cars in this scene.
+578,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000503-rMnhuSvpgPzZuArHK.jpg,person,0,Count the people in this scene.
+579,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000503-rMnhuSvpgPzZuArHK.jpg,car,12,How many cars are visible in this thermal image?
+580,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000519-vgSvtETH83wJsczFn.jpg,person,0,How many people are visible in this thermal image?
+581,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000519-vgSvtETH83wJsczFn.jpg,car,12,How many cars can you see?
+582,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000534-PB4vGvxj9YMsNQMpe.jpg,person,0,What is the number of people in this infrared frame?
+583,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000534-PB4vGvxj9YMsNQMpe.jpg,car,12,What is the number of cars in this infrared frame?
+584,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000549-YLyLjTtQidjqBzgHe.jpg,person,0,How many people can you see?
+585,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000549-YLyLjTtQidjqBzgHe.jpg,car,14,How many cars can you see?
+586,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000368-HL5TWn88BNW8astxS.jpg,person,1,What is the number of people in this infrared frame?
+587,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000368-HL5TWn88BNW8astxS.jpg,car,1,Count the cars in this scene.
+588,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000373-cFKeq6rSxWTpNBDTA.jpg,person,1,How many people can you see?
+589,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000373-cFKeq6rSxWTpNBDTA.jpg,car,1,Count the cars in this scene.
+590,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000379-uFhfeJQrCyS2HKRJi.jpg,person,1,What is the number of people in this infrared frame?
+591,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000379-uFhfeJQrCyS2HKRJi.jpg,car,1,How many cars can you see?
+592,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000384-m29vgtQHExbtiywKT.jpg,person,1,What is the number of people in this infrared frame?
+593,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000384-m29vgtQHExbtiywKT.jpg,car,1,Count the cars in this scene.
+594,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000390-QqyWFgb6PgSKHncp9.jpg,person,1,What is the number of people in this infrared frame?
+595,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000390-QqyWFgb6PgSKHncp9.jpg,car,1,How many cars are visible in this thermal image?
+596,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000396-7meGEM5KHZHKNZvWB.jpg,person,1,How many people can you see?
+597,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000396-7meGEM5KHZHKNZvWB.jpg,car,1,How many cars can you see?
+598,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000401-Y4yPEyf24wgxS5wuJ.jpg,person,1,How many people can you see?
+599,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000401-Y4yPEyf24wgxS5wuJ.jpg,car,1,Count the cars in this scene.
+600,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000407-xjDeoryTfQffTPzJz.jpg,person,1,How many people can you see?
+601,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000407-xjDeoryTfQffTPzJz.jpg,car,1,How many cars are visible in this thermal image?
+602,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000412-DP8EwDn5Lpm8JkoGE.jpg,person,1,How many people can you see?
+603,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000412-DP8EwDn5Lpm8JkoGE.jpg,car,1,Count the cars in this scene.
+604,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000418-HyGpLkBmfkxxHSFNr.jpg,person,1,How many people can you see?
+605,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000418-HyGpLkBmfkxxHSFNr.jpg,car,1,How many cars can you see?
+606,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000424-NzZwCHGLMQPnBCCWs.jpg,person,1,How many people are visible in this thermal image?
+607,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000424-NzZwCHGLMQPnBCCWs.jpg,car,1,Count the cars in this scene.
+608,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000429-Ks66ifEjR6L6K6iHH.jpg,person,1,How many people are visible in this thermal image?
+609,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000429-Ks66ifEjR6L6K6iHH.jpg,car,1,What is the number of cars in this infrared frame?
+610,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000435-PyuW5c2SiWxzxkcer.jpg,person,1,How many people are visible in this thermal image?
+611,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000435-PyuW5c2SiWxzxkcer.jpg,car,1,What is the number of cars in this infrared frame?
+612,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000441-bgd6jEJWb3hhLh9rY.jpg,person,1,How many people can you see?
+613,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000441-bgd6jEJWb3hhLh9rY.jpg,car,1,How many cars are visible in this thermal image?
+614,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000446-X9zPa23NrYM9iE6tq.jpg,person,1,Count the people in this scene.
+615,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000446-X9zPa23NrYM9iE6tq.jpg,car,1,How many cars can you see?
+616,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000452-YdpLwa5RJgeobKqZp.jpg,person,1,Count the people in this scene.
+617,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000452-YdpLwa5RJgeobKqZp.jpg,car,1,Count the cars in this scene.
+618,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000457-5pbaFDpNTKkfHKbES.jpg,person,1,How many people can you see?
+619,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000457-5pbaFDpNTKkfHKbES.jpg,car,1,What is the number of cars in this infrared frame?
+620,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000463-gvLarQTtqaeW9g5MT.jpg,person,1,Count the people in this scene.
+621,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000463-gvLarQTtqaeW9g5MT.jpg,car,1,Count the cars in this scene.
+622,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000469-pGrGj5qq8d9t5M9w7.jpg,person,1,How many people are visible in this thermal image?
+623,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000469-pGrGj5qq8d9t5M9w7.jpg,car,1,How many cars can you see?
+624,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000474-coJmmznCBdHMCrND8.jpg,person,1,Count the people in this scene.
+625,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000474-coJmmznCBdHMCrND8.jpg,car,1,What is the number of cars in this infrared frame?
+626,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000480-aWSuzqzRxhFb8zSj5.jpg,person,1,Count the people in this scene.
+627,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000480-aWSuzqzRxhFb8zSj5.jpg,car,1,How many cars can you see?
+628,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000486-rEMXqRNvEDwTrivWi.jpg,person,1,Count the people in this scene.
+629,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000486-rEMXqRNvEDwTrivWi.jpg,car,1,What is the number of cars in this infrared frame?
+630,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000491-QmGQCP84Kryc4GHK7.jpg,person,1,What is the number of people in this infrared frame?
+631,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000491-QmGQCP84Kryc4GHK7.jpg,car,1,How many cars can you see?
+632,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000497-wp7yMNq64t2sNmMik.jpg,person,1,Count the people in this scene.
+633,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000497-wp7yMNq64t2sNmMik.jpg,car,1,How many cars are visible in this thermal image?
+634,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000502-RydGgEAiFTX7nDsz9.jpg,person,1,What is the number of people in this infrared frame?
+635,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000502-RydGgEAiFTX7nDsz9.jpg,car,1,How many cars can you see?
+636,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000508-ScdS2vXpsHpeRhCnN.jpg,person,1,Count the people in this scene.
+637,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000508-ScdS2vXpsHpeRhCnN.jpg,car,1,How many cars can you see?
+638,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000514-BRKqpBCgk9DM7HvrG.jpg,person,1,What is the number of people in this infrared frame?
+639,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000514-BRKqpBCgk9DM7HvrG.jpg,car,1,How many cars can you see?
+640,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000519-sk9vNJgbgx6yJDRKd.jpg,person,1,What is the number of people in this infrared frame?
+641,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000519-sk9vNJgbgx6yJDRKd.jpg,car,1,How many cars are visible in this thermal image?
+642,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000525-nTh6KG8aAfWkwDuWD.jpg,person,1,What is the number of people in this infrared frame?
+643,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000525-nTh6KG8aAfWkwDuWD.jpg,car,1,What is the number of cars in this infrared frame?
+644,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000531-b6Dw7RR5NwkpN6NrF.jpg,person,1,Count the people in this scene.
+645,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000531-b6Dw7RR5NwkpN6NrF.jpg,car,1,What is the number of cars in this infrared frame?
+646,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000536-rYrFaSL9FbSZvYDNN.jpg,person,1,How many people can you see?
+647,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000536-rYrFaSL9FbSZvYDNN.jpg,car,1,How many cars can you see?
+648,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000542-t52Hewns3Smg7j3H7.jpg,person,1,Count the people in this scene.
+649,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000542-t52Hewns3Smg7j3H7.jpg,car,1,How many cars can you see?
+650,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000547-PEfqq3BYkLLFRHMj6.jpg,person,1,How many people are visible in this thermal image?
+651,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000547-PEfqq3BYkLLFRHMj6.jpg,car,1,How many cars are visible in this thermal image?
+652,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000553-oDXn5XGupXFjmsnhQ.jpg,person,1,Count the people in this scene.
+653,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000553-oDXn5XGupXFjmsnhQ.jpg,car,1,How many cars can you see?
+654,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000559-cgAxaEkCh6aQPzEtk.jpg,person,1,How many people can you see?
+655,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000559-cgAxaEkCh6aQPzEtk.jpg,car,1,What is the number of cars in this infrared frame?
+656,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000564-MkvyaGaNzmwwwsQx5.jpg,person,1,Count the people in this scene.
+657,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000564-MkvyaGaNzmwwwsQx5.jpg,car,1,How many cars can you see?
+658,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000570-aWwfrdCnPtYwBuDZJ.jpg,person,1,How many people are visible in this thermal image?
+659,count,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000570-aWwfrdCnPtYwBuDZJ.jpg,car,1,What is the number of cars in this infrared frame?
+660,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000745-L6K5SC6fYjHNC8uff.jpg,person,1,Is there at least one person visible in the scene?
+661,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000745-L6K5SC6fYjHNC8uff.jpg,car,1,Is there at least one car visible in the scene?
+662,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000753-dawkATbPddDMwqFHZ.jpg,person,1,Is there at least one person visible in the scene?
+663,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000753-dawkATbPddDMwqFHZ.jpg,car,1,Can you see any cars in this infrared frame?
+664,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000762-6aivYxHefyTwZzPBv.jpg,person,1,Are there any people in this thermal image?
+665,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000762-6aivYxHefyTwZzPBv.jpg,car,1,Can you see any cars in this infrared frame?
+666,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000771-8HiygT28jzq2TaiNw.jpg,person,1,Can you see any people in this infrared frame?
+667,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000771-8HiygT28jzq2TaiNw.jpg,car,1,Is there at least one car visible in the scene?
+668,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000780-H26ChvwsyEFy8qmHd.jpg,person,1,Are there any people in this thermal image?
+669,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000780-H26ChvwsyEFy8qmHd.jpg,car,1,Are there any cars in this thermal image?
+670,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000789-uABtKsCKjHfdsyTxP.jpg,person,1,Can you see any people in this infrared frame?
+671,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000789-uABtKsCKjHfdsyTxP.jpg,car,1,Are there any cars in this thermal image?
+672,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000798-ka8NeEar8sbgxkcGf.jpg,person,1,Is there at least one person visible in the scene?
+673,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000798-ka8NeEar8sbgxkcGf.jpg,car,1,Are there any cars in this thermal image?
+674,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000807-a85QgDKXuYLB9KNCh.jpg,person,1,Can you see any people in this infrared frame?
+675,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000807-a85QgDKXuYLB9KNCh.jpg,car,1,Are there any cars in this thermal image?
+676,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000816-sL3oFPcGWQG4RRaBp.jpg,person,1,Can you see any people in this infrared frame?
+677,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000816-sL3oFPcGWQG4RRaBp.jpg,car,1,Is there at least one car visible in the scene?
+678,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000825-zKAPHX5ksJhYYmrG6.jpg,person,1,Can you see any people in this infrared frame?
+679,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000825-zKAPHX5ksJhYYmrG6.jpg,car,1,Are there any cars in this thermal image?
+680,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000833-yiFM8Q5ezwMeT2uw9.jpg,person,1,Can you see any people in this infrared frame?
+681,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000833-yiFM8Q5ezwMeT2uw9.jpg,car,1,Can you see any cars in this infrared frame?
+682,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000842-a7kjXBvnaFqJ7vkR7.jpg,person,1,Is there at least one person visible in the scene?
+683,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000842-a7kjXBvnaFqJ7vkR7.jpg,car,1,Is there at least one car visible in the scene?
+684,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000851-3vqpDD8gYhCaoYnhi.jpg,person,1,Are there any people in this thermal image?
+685,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000851-3vqpDD8gYhCaoYnhi.jpg,car,1,Is there at least one car visible in the scene?
+686,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000860-gSsyewyQdmuhs64dh.jpg,person,1,Are there any people in this thermal image?
+687,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000860-gSsyewyQdmuhs64dh.jpg,car,1,Can you see any cars in this infrared frame?
+688,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000869-DsGHfzAfcWjRSJc8J.jpg,person,1,Is there at least one person visible in the scene?
+689,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000869-DsGHfzAfcWjRSJc8J.jpg,car,1,Are there any cars in this thermal image?
+690,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000878-sXCyDDa4KcqDpmfTY.jpg,person,1,Is there at least one person visible in the scene?
+691,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000878-sXCyDDa4KcqDpmfTY.jpg,car,1,Are there any cars in this thermal image?
+692,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000887-phsLrxHFmzYoJapaX.jpg,person,1,Are there any people in this thermal image?
+693,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000887-phsLrxHFmzYoJapaX.jpg,car,1,Is there at least one car visible in the scene?
+694,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000896-Wn6jG5YxgkAF4fRck.jpg,person,1,Are there any people in this thermal image?
+695,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000896-Wn6jG5YxgkAF4fRck.jpg,car,1,Is there at least one car visible in the scene?
+696,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000905-pYESQ9eaxDBiWceLr.jpg,person,1,Can you see any people in this infrared frame?
+697,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000905-pYESQ9eaxDBiWceLr.jpg,car,1,Can you see any cars in this infrared frame?
+698,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000914-96h3d3Wz7E9rmkonr.jpg,person,1,Are there any people in this thermal image?
+699,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000914-96h3d3Wz7E9rmkonr.jpg,car,1,Are there any cars in this thermal image?
+700,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000922-fjgcD78CJaxiSXCez.jpg,person,1,Is there at least one person visible in the scene?
+701,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000922-fjgcD78CJaxiSXCez.jpg,car,1,Are there any cars in this thermal image?
+702,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000931-ZprM3rBWRdBfLNjuX.jpg,person,1,Is there at least one person visible in the scene?
+703,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000931-ZprM3rBWRdBfLNjuX.jpg,car,1,Are there any cars in this thermal image?
+704,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000940-9aRRtfqX4nf4rTkkh.jpg,person,1,Is there at least one person visible in the scene?
+705,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000940-9aRRtfqX4nf4rTkkh.jpg,car,1,Can you see any cars in this infrared frame?
+706,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000949-ACNZA77kDzhhMCNyW.jpg,person,1,Is there at least one person visible in the scene?
+707,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000949-ACNZA77kDzhhMCNyW.jpg,car,1,Is there at least one car visible in the scene?
+708,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000958-LfKMJjwQzFuJKptfe.jpg,person,1,Is there at least one person visible in the scene?
+709,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000958-LfKMJjwQzFuJKptfe.jpg,car,1,Can you see any cars in this infrared frame?
+710,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000967-2DNSqQZh3w3A9gSvc.jpg,person,1,Can you see any people in this infrared frame?
+711,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000967-2DNSqQZh3w3A9gSvc.jpg,car,1,Is there at least one car visible in the scene?
+712,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000976-MCu2pMd9qd36Zokjn.jpg,person,1,Is there at least one person visible in the scene?
+713,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000976-MCu2pMd9qd36Zokjn.jpg,car,1,Is there at least one car visible in the scene?
+714,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000985-F4aj2buKb35kg9KrH.jpg,person,1,Is there at least one person visible in the scene?
+715,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000985-F4aj2buKb35kg9KrH.jpg,car,1,Is there at least one car visible in the scene?
+716,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000994-BJZAHgLmDHWixRqGp.jpg,person,1,Is there at least one person visible in the scene?
+717,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_000994-BJZAHgLmDHWixRqGp.jpg,car,1,Are there any cars in this thermal image?
+718,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001002-woJTrhk2wbogXEhEc.jpg,person,1,Is there at least one person visible in the scene?
+719,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001002-woJTrhk2wbogXEhEc.jpg,car,1,Can you see any cars in this infrared frame?
+720,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001011-ZMpiccHBPNveZnSak.jpg,person,1,Is there at least one person visible in the scene?
+721,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001011-ZMpiccHBPNveZnSak.jpg,car,1,Is there at least one car visible in the scene?
+722,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001020-7oXZ9FLEGFcAgn2vD.jpg,person,1,Are there any people in this thermal image?
+723,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001020-7oXZ9FLEGFcAgn2vD.jpg,car,1,Is there at least one car visible in the scene?
+724,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001029-oous55QduqBrX3xhD.jpg,person,1,Is there at least one person visible in the scene?
+725,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001029-oous55QduqBrX3xhD.jpg,car,1,Is there at least one car visible in the scene?
+726,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001038-eA8amMBKNxhps6FbE.jpg,person,1,Can you see any people in this infrared frame?
+727,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001038-eA8amMBKNxhps6FbE.jpg,car,1,Can you see any cars in this infrared frame?
+728,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001047-HGAhDYEyc2FLaDzRo.jpg,person,1,Are there any people in this thermal image?
+729,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001047-HGAhDYEyc2FLaDzRo.jpg,car,1,Is there at least one car visible in the scene?
+730,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001056-95qGqGi3QmaRo2jtz.jpg,person,1,Can you see any people in this infrared frame?
+731,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001056-95qGqGi3QmaRo2jtz.jpg,car,1,Are there any cars in this thermal image?
+732,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001065-5bAAPJ7Wst6a97z9F.jpg,person,1,Are there any people in this thermal image?
+733,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001065-5bAAPJ7Wst6a97z9F.jpg,car,1,Is there at least one car visible in the scene?
+734,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001074-TMZdAu2aH3uA4PhfH.jpg,person,1,Is there at least one person visible in the scene?
+735,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_4FRnNpmSmwktFJKjg_001074-TMZdAu2aH3uA4PhfH.jpg,car,1,Are there any cars in this thermal image?
+736,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000099-rbCJf3jqi8N8SHmrk.jpg,person,0,Are there any people in this thermal image?
+737,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000099-rbCJf3jqi8N8SHmrk.jpg,car,0,Can you see any cars in this infrared frame?
+738,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000109-xgREg43sgTFBBCHSt.jpg,person,0,Are there any people in this thermal image?
+739,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000109-xgREg43sgTFBBCHSt.jpg,car,0,Are there any cars in this thermal image?
+740,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000120-TgQwYbppPoCuDvD2g.jpg,person,0,Can you see any people in this infrared frame?
+741,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000120-TgQwYbppPoCuDvD2g.jpg,car,0,Is there at least one car visible in the scene?
+742,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000131-u496MnqnC9PN3ZRH3.jpg,person,0,Is there at least one person visible in the scene?
+743,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000131-u496MnqnC9PN3ZRH3.jpg,car,0,Is there at least one car visible in the scene?
+744,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000142-3wsWuhA2JDZPsMd33.jpg,person,0,Is there at least one person visible in the scene?
+745,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000142-3wsWuhA2JDZPsMd33.jpg,car,0,Is there at least one car visible in the scene?
+746,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000153-E4DQKFW3PXD7pLPNa.jpg,person,0,Are there any people in this thermal image?
+747,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000153-E4DQKFW3PXD7pLPNa.jpg,car,0,Is there at least one car visible in the scene?
+748,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000163-mRum2Qz5cfF6CyAjT.jpg,person,0,Can you see any people in this infrared frame?
+749,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000163-mRum2Qz5cfF6CyAjT.jpg,car,0,Is there at least one car visible in the scene?
+750,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000174-sNZEoywBz2NAgErBa.jpg,person,0,Are there any people in this thermal image?
+751,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000174-sNZEoywBz2NAgErBa.jpg,car,0,Are there any cars in this thermal image?
+752,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000185-2GNL79kKxnZBeix9j.jpg,person,0,Can you see any people in this infrared frame?
+753,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000185-2GNL79kKxnZBeix9j.jpg,car,0,Are there any cars in this thermal image?
+754,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000196-xJczyAyRAaDf9f8bf.jpg,person,0,Can you see any people in this infrared frame?
+755,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000196-xJczyAyRAaDf9f8bf.jpg,car,0,Are there any cars in this thermal image?
+756,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000207-WuR9X5edvTLESMCph.jpg,person,0,Are there any people in this thermal image?
+757,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000207-WuR9X5edvTLESMCph.jpg,car,0,Is there at least one car visible in the scene?
+758,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000217-8X8yamk8ww8Gnb9Qc.jpg,person,0,Are there any people in this thermal image?
+759,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000217-8X8yamk8ww8Gnb9Qc.jpg,car,0,Can you see any cars in this infrared frame?
+760,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000228-8LGFjCaSyeNTu3sbJ.jpg,person,0,Can you see any people in this infrared frame?
+761,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000228-8LGFjCaSyeNTu3sbJ.jpg,car,0,Is there at least one car visible in the scene?
+762,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000239-gwmsNrRaLDbA3v5KA.jpg,person,0,Are there any people in this thermal image?
+763,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000239-gwmsNrRaLDbA3v5KA.jpg,car,0,Is there at least one car visible in the scene?
+764,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000250-qpCRxKWEHmBGfsgWJ.jpg,person,0,Is there at least one person visible in the scene?
+765,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000250-qpCRxKWEHmBGfsgWJ.jpg,car,0,Is there at least one car visible in the scene?
+766,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000261-GcNchqAi9ekCSqbNC.jpg,person,0,Can you see any people in this infrared frame?
+767,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000261-GcNchqAi9ekCSqbNC.jpg,car,0,Is there at least one car visible in the scene?
+768,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000272-4iF8YWQXCsMdQwXqH.jpg,person,0,Can you see any people in this infrared frame?
+769,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000272-4iF8YWQXCsMdQwXqH.jpg,car,0,Is there at least one car visible in the scene?
+770,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000282-2MjMENAnfGTqyT8dk.jpg,person,0,Can you see any people in this infrared frame?
+771,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000282-2MjMENAnfGTqyT8dk.jpg,car,1,Can you see any cars in this infrared frame?
+772,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000293-wbXutxiXqssH233m9.jpg,person,0,Is there at least one person visible in the scene?
+773,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000293-wbXutxiXqssH233m9.jpg,car,1,Can you see any cars in this infrared frame?
+774,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000304-niGeWge7J4hKhTQPx.jpg,person,0,Are there any people in this thermal image?
+775,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000304-niGeWge7J4hKhTQPx.jpg,car,1,Can you see any cars in this infrared frame?
+776,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000315-xYEnKMkp7PeMXm2SQ.jpg,person,0,Can you see any people in this infrared frame?
+777,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000315-xYEnKMkp7PeMXm2SQ.jpg,car,1,Can you see any cars in this infrared frame?
+778,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000326-QEYKFfhgL52MprH5S.jpg,person,0,Is there at least one person visible in the scene?
+779,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000326-QEYKFfhgL52MprH5S.jpg,car,1,Are there any cars in this thermal image?
+780,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000336-h3EFgWfx26oRhZCar.jpg,person,0,Is there at least one person visible in the scene?
+781,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000336-h3EFgWfx26oRhZCar.jpg,car,1,Are there any cars in this thermal image?
+782,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000347-MNX434w4XEt5gRjvy.jpg,person,0,Are there any people in this thermal image?
+783,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000347-MNX434w4XEt5gRjvy.jpg,car,1,Can you see any cars in this infrared frame?
+784,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000358-iZHWTyKkQ6kiMbv9c.jpg,person,0,Is there at least one person visible in the scene?
+785,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000358-iZHWTyKkQ6kiMbv9c.jpg,car,1,Are there any cars in this thermal image?
+786,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000369-av4LDaF8bsixTbNub.jpg,person,0,Are there any people in this thermal image?
+787,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000369-av4LDaF8bsixTbNub.jpg,car,1,Are there any cars in this thermal image?
+788,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000380-mwnzqarcaxym5Ai4w.jpg,person,0,Are there any people in this thermal image?
+789,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000380-mwnzqarcaxym5Ai4w.jpg,car,0,Is there at least one car visible in the scene?
+790,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000391-2sXAztD4tqq2A5qoY.jpg,person,0,Is there at least one person visible in the scene?
+791,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000391-2sXAztD4tqq2A5qoY.jpg,car,0,Are there any cars in this thermal image?
+792,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000401-BfLqczi7DrdZRZx8j.jpg,person,0,Is there at least one person visible in the scene?
+793,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000401-BfLqczi7DrdZRZx8j.jpg,car,0,Can you see any cars in this infrared frame?
+794,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000412-SeXKEnafuvCQ9F4Qi.jpg,person,0,Are there any people in this thermal image?
+795,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000412-SeXKEnafuvCQ9F4Qi.jpg,car,0,Are there any cars in this thermal image?
+796,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000423-oNAWKutpChF2qxzAf.jpg,person,0,Is there at least one person visible in the scene?
+797,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000423-oNAWKutpChF2qxzAf.jpg,car,0,Is there at least one car visible in the scene?
+798,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000434-xWTJG8RfLmwDyxGNB.jpg,person,0,Can you see any people in this infrared frame?
+799,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000434-xWTJG8RfLmwDyxGNB.jpg,car,0,Are there any cars in this thermal image?
+800,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000445-29WoxRodX9zDjkMkh.jpg,person,0,Is there at least one person visible in the scene?
+801,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000445-29WoxRodX9zDjkMkh.jpg,car,0,Is there at least one car visible in the scene?
+802,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000455-LdREiaSvQsJ5Yzqaa.jpg,person,0,Are there any people in this thermal image?
+803,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000455-LdREiaSvQsJ5Yzqaa.jpg,car,1,Is there at least one car visible in the scene?
+804,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000466-Tuej6KWjEt6YLnKMk.jpg,person,0,Are there any people in this thermal image?
+805,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000466-Tuej6KWjEt6YLnKMk.jpg,car,1,Are there any cars in this thermal image?
+806,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000477-v8grhTriFFaci8aZu.jpg,person,0,Can you see any people in this infrared frame?
+807,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000477-v8grhTriFFaci8aZu.jpg,car,1,Is there at least one car visible in the scene?
+808,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000488-cjeQiHs6AnEB4zcvr.jpg,person,0,Can you see any people in this infrared frame?
+809,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000488-cjeQiHs6AnEB4zcvr.jpg,car,1,Can you see any cars in this infrared frame?
+810,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000499-4g95pSW6mKhazr3J9.jpg,person,0,Is there at least one person visible in the scene?
+811,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_5RSrbWYu9eokv5bvR_000499-4g95pSW6mKhazr3J9.jpg,car,1,Is there at least one car visible in the scene?
+812,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000000-AtwgibtN2KNCuTyZd.jpg,person,1,Are there any people in this thermal image?
+813,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000000-AtwgibtN2KNCuTyZd.jpg,car,1,Is there at least one car visible in the scene?
+814,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000005-ZovfSdQAdYrZxJGhv.jpg,person,1,Is there at least one person visible in the scene?
+815,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000005-ZovfSdQAdYrZxJGhv.jpg,car,1,Can you see any cars in this infrared frame?
+816,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000011-L3YtxKzEBhzx2Y3yE.jpg,person,1,Are there any people in this thermal image?
+817,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000011-L3YtxKzEBhzx2Y3yE.jpg,car,1,Is there at least one car visible in the scene?
+818,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000017-WGCQyn6iSKbJA7oaA.jpg,person,1,Is there at least one person visible in the scene?
+819,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000017-WGCQyn6iSKbJA7oaA.jpg,car,1,Are there any cars in this thermal image?
+820,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000023-gjam63LCxRvytfkue.jpg,person,1,Are there any people in this thermal image?
+821,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000023-gjam63LCxRvytfkue.jpg,car,1,Are there any cars in this thermal image?
+822,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000029-3daq6vgg4qPbTEtmt.jpg,person,1,Is there at least one person visible in the scene?
+823,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000029-3daq6vgg4qPbTEtmt.jpg,car,1,Can you see any cars in this infrared frame?
+824,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000035-5Dnjs57YfscpKj8An.jpg,person,1,Can you see any people in this infrared frame?
+825,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000035-5Dnjs57YfscpKj8An.jpg,car,1,Can you see any cars in this infrared frame?
+826,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000041-cehfSXaNw6RfNyvBp.jpg,person,1,Are there any people in this thermal image?
+827,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000041-cehfSXaNw6RfNyvBp.jpg,car,1,Are there any cars in this thermal image?
+828,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000047-yiafE6z9N5PtfHnSH.jpg,person,1,Is there at least one person visible in the scene?
+829,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000047-yiafE6z9N5PtfHnSH.jpg,car,1,Are there any cars in this thermal image?
+830,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000053-3DtD28HJ4uGDaEcAS.jpg,person,1,Is there at least one person visible in the scene?
+831,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000053-3DtD28HJ4uGDaEcAS.jpg,car,1,Is there at least one car visible in the scene?
+832,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000059-hY7B5y9Frdi5FauHJ.jpg,person,1,Can you see any people in this infrared frame?
+833,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000059-hY7B5y9Frdi5FauHJ.jpg,car,1,Is there at least one car visible in the scene?
+834,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000065-vdQ8oPr9nJaTQaFPG.jpg,person,1,Can you see any people in this infrared frame?
+835,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000065-vdQ8oPr9nJaTQaFPG.jpg,car,1,Can you see any cars in this infrared frame?
+836,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000071-8aQx3wMxCSRYZc4p8.jpg,person,1,Is there at least one person visible in the scene?
+837,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000071-8aQx3wMxCSRYZc4p8.jpg,car,1,Are there any cars in this thermal image?
+838,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000077-ZWrGMnvuyKQBRyx2T.jpg,person,1,Are there any people in this thermal image?
+839,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000077-ZWrGMnvuyKQBRyx2T.jpg,car,1,Can you see any cars in this infrared frame?
+840,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000083-QZdmCvFEbWu7P94aB.jpg,person,1,Can you see any people in this infrared frame?
+841,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000083-QZdmCvFEbWu7P94aB.jpg,car,1,Is there at least one car visible in the scene?
+842,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000089-yNySGdPrfDFTEzffv.jpg,person,1,Is there at least one person visible in the scene?
+843,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000089-yNySGdPrfDFTEzffv.jpg,car,1,Is there at least one car visible in the scene?
+844,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000095-v9cvpt3dntMRYPYf2.jpg,person,1,Can you see any people in this infrared frame?
+845,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000095-v9cvpt3dntMRYPYf2.jpg,car,1,Are there any cars in this thermal image?
+846,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000101-EhNDT9f7dKNqLqsoi.jpg,person,1,Is there at least one person visible in the scene?
+847,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000101-EhNDT9f7dKNqLqsoi.jpg,car,1,Can you see any cars in this infrared frame?
+848,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000107-oHxznHuLSdKQidwyc.jpg,person,1,Is there at least one person visible in the scene?
+849,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000107-oHxznHuLSdKQidwyc.jpg,car,1,Are there any cars in this thermal image?
+850,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000113-AKgE2via2krv3ANmE.jpg,person,1,Can you see any people in this infrared frame?
+851,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000113-AKgE2via2krv3ANmE.jpg,car,1,Is there at least one car visible in the scene?
+852,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000118-39pEBtBaYgfvWyva2.jpg,person,1,Can you see any people in this infrared frame?
+853,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000118-39pEBtBaYgfvWyva2.jpg,car,1,Can you see any cars in this infrared frame?
+854,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000124-wuTT4nLbN58NNQGCz.jpg,person,1,Are there any people in this thermal image?
+855,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000124-wuTT4nLbN58NNQGCz.jpg,car,1,Can you see any cars in this infrared frame?
+856,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000130-9LGG4coavpHovDZvJ.jpg,person,1,Can you see any people in this infrared frame?
+857,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000130-9LGG4coavpHovDZvJ.jpg,car,1,Are there any cars in this thermal image?
+858,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000136-GQajiBYk6bDesJjWk.jpg,person,1,Are there any people in this thermal image?
+859,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000136-GQajiBYk6bDesJjWk.jpg,car,1,Are there any cars in this thermal image?
+860,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000142-dyMzKcPwHd4yMua6n.jpg,person,1,Is there at least one person visible in the scene?
+861,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000142-dyMzKcPwHd4yMua6n.jpg,car,1,Is there at least one car visible in the scene?
+862,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000148-zQidGFgSLigWLc4hg.jpg,person,1,Are there any people in this thermal image?
+863,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000148-zQidGFgSLigWLc4hg.jpg,car,1,Is there at least one car visible in the scene?
+864,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000154-kLXfeyhYduhh2xcGJ.jpg,person,1,Are there any people in this thermal image?
+865,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000154-kLXfeyhYduhh2xcGJ.jpg,car,1,Are there any cars in this thermal image?
+866,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000160-MaJywfgKcPbsBjrb4.jpg,person,1,Can you see any people in this infrared frame?
+867,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000160-MaJywfgKcPbsBjrb4.jpg,car,1,Are there any cars in this thermal image?
+868,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000166-YRiDvEDNTv8irYcJf.jpg,person,1,Can you see any people in this infrared frame?
+869,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000166-YRiDvEDNTv8irYcJf.jpg,car,1,Can you see any cars in this infrared frame?
+870,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000172-okJjAp2jw3nfJ2XZN.jpg,person,1,Is there at least one person visible in the scene?
+871,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000172-okJjAp2jw3nfJ2XZN.jpg,car,1,Can you see any cars in this infrared frame?
+872,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000178-bY522EhZkXWeBBj2C.jpg,person,1,Are there any people in this thermal image?
+873,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000178-bY522EhZkXWeBBj2C.jpg,car,1,Is there at least one car visible in the scene?
+874,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000184-YgMdNk2emmuXYts6a.jpg,person,1,Are there any people in this thermal image?
+875,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000184-YgMdNk2emmuXYts6a.jpg,car,1,Are there any cars in this thermal image?
+876,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000190-cx2Csuyt7RjvCqBWN.jpg,person,1,Can you see any people in this infrared frame?
+877,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000190-cx2Csuyt7RjvCqBWN.jpg,car,1,Is there at least one car visible in the scene?
+878,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000196-ztQcsPbfaR7PERTT8.jpg,person,1,Are there any people in this thermal image?
+879,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000196-ztQcsPbfaR7PERTT8.jpg,car,1,Can you see any cars in this infrared frame?
+880,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000202-bpjfxc3C28nsRmwNZ.jpg,person,1,Are there any people in this thermal image?
+881,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000202-bpjfxc3C28nsRmwNZ.jpg,car,1,Are there any cars in this thermal image?
+882,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000208-gLs8GhpqQDmdK559y.jpg,person,1,Is there at least one person visible in the scene?
+883,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000208-gLs8GhpqQDmdK559y.jpg,car,1,Is there at least one car visible in the scene?
+884,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000214-XiybhsZpLSaWcHW4X.jpg,person,1,Is there at least one person visible in the scene?
+885,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000214-XiybhsZpLSaWcHW4X.jpg,car,1,Can you see any cars in this infrared frame?
+886,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000220-TFyDPk6FqmZjmQFBo.jpg,person,1,Are there any people in this thermal image?
+887,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_6tLtjdkv5K5BuhB37_000220-TFyDPk6FqmZjmQFBo.jpg,car,1,Can you see any cars in this infrared frame?
+888,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006393-4CmWLRiGKdE4y8qdq.jpg,person,1,Is there at least one person visible in the scene?
+889,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006393-4CmWLRiGKdE4y8qdq.jpg,car,1,Are there any cars in this thermal image?
+890,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006404-ePuRKeGLbxDY6TcQ2.jpg,person,1,Can you see any people in this infrared frame?
+891,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006404-ePuRKeGLbxDY6TcQ2.jpg,car,1,Can you see any cars in this infrared frame?
+892,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006415-Q4HikkkQme5wALKQz.jpg,person,1,Are there any people in this thermal image?
+893,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006415-Q4HikkkQme5wALKQz.jpg,car,1,Is there at least one car visible in the scene?
+894,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006426-Zie9sSmbTJqMcjHj8.jpg,person,1,Is there at least one person visible in the scene?
+895,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006426-Zie9sSmbTJqMcjHj8.jpg,car,1,Is there at least one car visible in the scene?
+896,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006438-He8ZRgfP62YaxgoP2.jpg,person,1,Can you see any people in this infrared frame?
+897,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006438-He8ZRgfP62YaxgoP2.jpg,car,1,Can you see any cars in this infrared frame?
+898,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006449-7SwgeYWSC9JxYt9aL.jpg,person,1,Can you see any people in this infrared frame?
+899,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006449-7SwgeYWSC9JxYt9aL.jpg,car,1,Are there any cars in this thermal image?
+900,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006460-veG3Sb3eKjgh5M35C.jpg,person,1,Can you see any people in this infrared frame?
+901,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006460-veG3Sb3eKjgh5M35C.jpg,car,1,Are there any cars in this thermal image?
+902,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006471-KK27K9Ce9uWCkHxrp.jpg,person,1,Can you see any people in this infrared frame?
+903,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006471-KK27K9Ce9uWCkHxrp.jpg,car,1,Is there at least one car visible in the scene?
+904,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006483-7zyRW5ZTaHBJrYTF2.jpg,person,1,Are there any people in this thermal image?
+905,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006483-7zyRW5ZTaHBJrYTF2.jpg,car,1,Is there at least one car visible in the scene?
+906,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006494-aCGBrecJaYCoZi2x4.jpg,person,1,Can you see any people in this infrared frame?
+907,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006494-aCGBrecJaYCoZi2x4.jpg,car,1,Is there at least one car visible in the scene?
+908,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006505-x9KMCKzNpGAskwWCK.jpg,person,1,Is there at least one person visible in the scene?
+909,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006505-x9KMCKzNpGAskwWCK.jpg,car,1,Is there at least one car visible in the scene?
+910,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006516-bC4eyTMbJ52GtjMTb.jpg,person,1,Are there any people in this thermal image?
+911,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006516-bC4eyTMbJ52GtjMTb.jpg,car,1,Can you see any cars in this infrared frame?
+912,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006528-8JsWTYSu2ASLAqkXh.jpg,person,1,Are there any people in this thermal image?
+913,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006528-8JsWTYSu2ASLAqkXh.jpg,car,1,Are there any cars in this thermal image?
+914,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006539-keKQMbNSMM7qoXQzW.jpg,person,1,Are there any people in this thermal image?
+915,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006539-keKQMbNSMM7qoXQzW.jpg,car,1,Are there any cars in this thermal image?
+916,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006550-ZSusjmvTHfXtH8cvN.jpg,person,1,Can you see any people in this infrared frame?
+917,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_006550-ZSusjmvTHfXtH8cvN.jpg,car,1,Can you see any cars in this infrared frame?
+918,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007813-eqbiL8R9zBBT6Fgw8.jpg,person,1,Can you see any people in this infrared frame?
+919,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007813-eqbiL8R9zBBT6Fgw8.jpg,car,1,Are there any cars in this thermal image?
+920,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007825-2oxLEyh7WBP6qeXAi.jpg,person,1,Can you see any people in this infrared frame?
+921,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007825-2oxLEyh7WBP6qeXAi.jpg,car,1,Is there at least one car visible in the scene?
+922,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007836-PDLk3aQpwhxguPEWd.jpg,person,1,Is there at least one person visible in the scene?
+923,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007836-PDLk3aQpwhxguPEWd.jpg,car,1,Are there any cars in this thermal image?
+924,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007847-D9fbz8swNBRcqc4aw.jpg,person,1,Is there at least one person visible in the scene?
+925,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007847-D9fbz8swNBRcqc4aw.jpg,car,1,Are there any cars in this thermal image?
+926,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007859-EYJmoGpCLywyTXGJ3.jpg,person,1,Is there at least one person visible in the scene?
+927,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007859-EYJmoGpCLywyTXGJ3.jpg,car,1,Is there at least one car visible in the scene?
+928,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007870-JfatdCmt6pwwvkdhB.jpg,person,1,Can you see any people in this infrared frame?
+929,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007870-JfatdCmt6pwwvkdhB.jpg,car,1,Are there any cars in this thermal image?
+930,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007881-77XAS4q8Li6viGt7s.jpg,person,1,Can you see any people in this infrared frame?
+931,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007881-77XAS4q8Li6viGt7s.jpg,car,1,Are there any cars in this thermal image?
+932,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007892-RRSMc9XhxZuETsegM.jpg,person,1,Can you see any people in this infrared frame?
+933,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007892-RRSMc9XhxZuETsegM.jpg,car,1,Is there at least one car visible in the scene?
+934,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007904-2AgDcwKypTSwnj8WS.jpg,person,1,Are there any people in this thermal image?
+935,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007904-2AgDcwKypTSwnj8WS.jpg,car,1,Are there any cars in this thermal image?
+936,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007915-9rag3nGgXRoQnxNiG.jpg,person,1,Is there at least one person visible in the scene?
+937,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007915-9rag3nGgXRoQnxNiG.jpg,car,1,Is there at least one car visible in the scene?
+938,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007926-WgL29tSm5SbmPJbHK.jpg,person,1,Are there any people in this thermal image?
+939,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007926-WgL29tSm5SbmPJbHK.jpg,car,1,Can you see any cars in this infrared frame?
+940,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007937-tec6iMui4YBdjZhDZ.jpg,person,1,Is there at least one person visible in the scene?
+941,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007937-tec6iMui4YBdjZhDZ.jpg,car,1,Is there at least one car visible in the scene?
+942,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007949-NLw5S5GHhkTRPGKxS.jpg,person,1,Can you see any people in this infrared frame?
+943,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007949-NLw5S5GHhkTRPGKxS.jpg,car,1,Can you see any cars in this infrared frame?
+944,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007960-q7SdNoWZGWcDxSi9Q.jpg,person,1,Are there any people in this thermal image?
+945,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007960-q7SdNoWZGWcDxSi9Q.jpg,car,1,Can you see any cars in this infrared frame?
+946,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007971-BcroPA6Jc6wxYMowQ.jpg,person,1,Are there any people in this thermal image?
+947,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007971-BcroPA6Jc6wxYMowQ.jpg,car,1,Can you see any cars in this infrared frame?
+948,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007982-d3MnDkA3TGGPsDZRs.jpg,person,1,Are there any people in this thermal image?
+949,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007982-d3MnDkA3TGGPsDZRs.jpg,car,1,Can you see any cars in this infrared frame?
+950,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007994-hndi8sYejMGErcPXG.jpg,person,1,Are there any people in this thermal image?
+951,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_007994-hndi8sYejMGErcPXG.jpg,car,1,Can you see any cars in this infrared frame?
+952,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008005-HC9Ddxy4eneQnwkgL.jpg,person,1,Is there at least one person visible in the scene?
+953,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008005-HC9Ddxy4eneQnwkgL.jpg,car,1,Can you see any cars in this infrared frame?
+954,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008016-hEgoZGg9DPmeK7pw7.jpg,person,1,Are there any people in this thermal image?
+955,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008016-hEgoZGg9DPmeK7pw7.jpg,car,1,Is there at least one car visible in the scene?
+956,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008027-EQ7pqBx5pveL2yp5t.jpg,person,1,Is there at least one person visible in the scene?
+957,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008027-EQ7pqBx5pveL2yp5t.jpg,car,1,Are there any cars in this thermal image?
+958,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008039-vWEgLmzegzFikYcuL.jpg,person,1,Are there any people in this thermal image?
+959,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008039-vWEgLmzegzFikYcuL.jpg,car,1,Are there any cars in this thermal image?
+960,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008050-Whcw3uAoFHvo4jfpd.jpg,person,1,Is there at least one person visible in the scene?
+961,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008050-Whcw3uAoFHvo4jfpd.jpg,car,1,Can you see any cars in this infrared frame?
+962,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008061-Sa2Ri6bDr9yS5AudG.jpg,person,1,Can you see any people in this infrared frame?
+963,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_SCiKdG3MqZfiE292B_008061-Sa2Ri6bDr9yS5AudG.jpg,car,1,Are there any cars in this thermal image?
+964,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000000-6BoyMAftA5NWgPSvN.jpg,person,1,Is there at least one person visible in the scene?
+965,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000000-6BoyMAftA5NWgPSvN.jpg,car,1,Are there any cars in this thermal image?
+966,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000027-zYiAfrMZvrYSGkGbn.jpg,person,1,Are there any people in this thermal image?
+967,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000027-zYiAfrMZvrYSGkGbn.jpg,car,1,Are there any cars in this thermal image?
+968,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000055-2MFM7cavYhHHcn9Sn.jpg,person,1,Is there at least one person visible in the scene?
+969,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000055-2MFM7cavYhHHcn9Sn.jpg,car,1,Are there any cars in this thermal image?
+970,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000083-YMFAQcKeRdXjqbYf6.jpg,person,1,Can you see any people in this infrared frame?
+971,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000083-YMFAQcKeRdXjqbYf6.jpg,car,1,Is there at least one car visible in the scene?
+972,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000111-znTfzFbp87YKP7o7k.jpg,person,1,Are there any people in this thermal image?
+973,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000111-znTfzFbp87YKP7o7k.jpg,car,1,Can you see any cars in this infrared frame?
+974,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000139-mtGisJzmuGtevo7Mh.jpg,person,1,Can you see any people in this infrared frame?
+975,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000139-mtGisJzmuGtevo7Mh.jpg,car,1,Are there any cars in this thermal image?
+976,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000167-ZcBtCcXghwgEDhLY3.jpg,person,1,Can you see any people in this infrared frame?
+977,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000167-ZcBtCcXghwgEDhLY3.jpg,car,1,Is there at least one car visible in the scene?
+978,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000195-sHtmvMjGiptpkfNZz.jpg,person,1,Is there at least one person visible in the scene?
+979,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000195-sHtmvMjGiptpkfNZz.jpg,car,1,Is there at least one car visible in the scene?
+980,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000223-QGJfg3cSWcSMpbpea.jpg,person,1,Are there any people in this thermal image?
+981,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000223-QGJfg3cSWcSMpbpea.jpg,car,1,Are there any cars in this thermal image?
+982,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000251-ESY7KpuQ9ZAHi3vFX.jpg,person,1,Is there at least one person visible in the scene?
+983,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000251-ESY7KpuQ9ZAHi3vFX.jpg,car,1,Are there any cars in this thermal image?
+984,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000279-BuHM3HZxiKGGXGNLL.jpg,person,1,Can you see any people in this infrared frame?
+985,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000279-BuHM3HZxiKGGXGNLL.jpg,car,1,Is there at least one car visible in the scene?
+986,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000307-AsQY3WixPvGAv8toD.jpg,person,1,Is there at least one person visible in the scene?
+987,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000307-AsQY3WixPvGAv8toD.jpg,car,1,Is there at least one car visible in the scene?
+988,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000335-W6LbNaqj7tMcpo35f.jpg,person,1,Are there any people in this thermal image?
+989,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000335-W6LbNaqj7tMcpo35f.jpg,car,1,Are there any cars in this thermal image?
+990,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000362-GX9iyWEkRov89vhFC.jpg,person,1,Are there any people in this thermal image?
+991,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000362-GX9iyWEkRov89vhFC.jpg,car,1,Can you see any cars in this infrared frame?
+992,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000390-zBRqhLFYQep3rWbCE.jpg,person,1,Is there at least one person visible in the scene?
+993,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000390-zBRqhLFYQep3rWbCE.jpg,car,1,Are there any cars in this thermal image?
+994,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000418-B3rDSNMAyTB4y7bqH.jpg,person,1,Are there any people in this thermal image?
+995,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000418-B3rDSNMAyTB4y7bqH.jpg,car,1,Is there at least one car visible in the scene?
+996,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000716-pwc574wGyierqqtkc.jpg,person,1,Is there at least one person visible in the scene?
+997,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000716-pwc574wGyierqqtkc.jpg,car,1,Can you see any cars in this infrared frame?
+998,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000744-KTPBtb4mgctWNFGpi.jpg,person,1,Can you see any people in this infrared frame?
+999,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000744-KTPBtb4mgctWNFGpi.jpg,car,1,Can you see any cars in this infrared frame?
+1000,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000772-xWnQ2oeSntrioWZ3a.jpg,person,1,Can you see any people in this infrared frame?
+1001,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000772-xWnQ2oeSntrioWZ3a.jpg,car,1,Are there any cars in this thermal image?
+1002,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000800-4YsHBXG76s5KQNChw.jpg,person,1,Is there at least one person visible in the scene?
+1003,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000800-4YsHBXG76s5KQNChw.jpg,car,1,Are there any cars in this thermal image?
+1004,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000828-FwbvMgBBPijaWn7Sd.jpg,person,1,Is there at least one person visible in the scene?
+1005,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000828-FwbvMgBBPijaWn7Sd.jpg,car,1,Is there at least one car visible in the scene?
+1006,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000856-LRJmEApBoC7BFtztR.jpg,person,1,Is there at least one person visible in the scene?
+1007,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000856-LRJmEApBoC7BFtztR.jpg,car,1,Are there any cars in this thermal image?
+1008,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000884-xnuvaQjJDXvbTqTGe.jpg,person,1,Is there at least one person visible in the scene?
+1009,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000884-xnuvaQjJDXvbTqTGe.jpg,car,1,Are there any cars in this thermal image?
+1010,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000912-QwP9oZ2b3doSJdAr5.jpg,person,1,Are there any people in this thermal image?
+1011,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_000912-QwP9oZ2b3doSJdAr5.jpg,car,1,Are there any cars in this thermal image?
+1012,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001117-Bc4eha2CpWHG9oktn.jpg,person,1,Are there any people in this thermal image?
+1013,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001117-Bc4eha2CpWHG9oktn.jpg,car,1,Are there any cars in this thermal image?
+1014,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001144-mdj6PF5zzTWKep6iX.jpg,person,1,Can you see any people in this infrared frame?
+1015,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001144-mdj6PF5zzTWKep6iX.jpg,car,1,Is there at least one car visible in the scene?
+1016,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001172-e2Aaa5ayQ3DE3wWao.jpg,person,1,Is there at least one person visible in the scene?
+1017,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001172-e2Aaa5ayQ3DE3wWao.jpg,car,1,Are there any cars in this thermal image?
+1018,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001200-L9GkmZ6uSpwR7yNsn.jpg,person,1,Can you see any people in this infrared frame?
+1019,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001200-L9GkmZ6uSpwR7yNsn.jpg,car,1,Can you see any cars in this infrared frame?
+1020,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001228-8wx5RZ7BDzaNeugc5.jpg,person,1,Is there at least one person visible in the scene?
+1021,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001228-8wx5RZ7BDzaNeugc5.jpg,car,1,Are there any cars in this thermal image?
+1022,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001256-CmL59Ax6wCYzvFKrv.jpg,person,1,Is there at least one person visible in the scene?
+1023,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001256-CmL59Ax6wCYzvFKrv.jpg,car,1,Are there any cars in this thermal image?
+1024,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001284-SCgyeJMwR9Xv2qTPz.jpg,person,1,Can you see any people in this infrared frame?
+1025,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001284-SCgyeJMwR9Xv2qTPz.jpg,car,1,Is there at least one car visible in the scene?
+1026,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001312-NfTb7WJKj5Tcvk9Kt.jpg,person,1,Are there any people in this thermal image?
+1027,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001312-NfTb7WJKj5Tcvk9Kt.jpg,car,1,Are there any cars in this thermal image?
+1028,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001340-JmZktxNunjDkXx4ue.jpg,person,1,Are there any people in this thermal image?
+1029,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001340-JmZktxNunjDkXx4ue.jpg,car,1,Are there any cars in this thermal image?
+1030,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001368-vcLW39W3tiwA5NnXB.jpg,person,1,Can you see any people in this infrared frame?
+1031,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001368-vcLW39W3tiwA5NnXB.jpg,car,1,Is there at least one car visible in the scene?
+1032,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001396-ZvR2BmFv9um2FW65w.jpg,person,1,Can you see any people in this infrared frame?
+1033,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001396-ZvR2BmFv9um2FW65w.jpg,car,1,Can you see any cars in this infrared frame?
+1034,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001424-QRBC25LrdpLBtsza8.jpg,person,1,Can you see any people in this infrared frame?
+1035,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001424-QRBC25LrdpLBtsza8.jpg,car,1,Is there at least one car visible in the scene?
+1036,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001452-iLfefQpHa4TjW9KHt.jpg,person,1,Is there at least one person visible in the scene?
+1037,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ZAtDSNuZZjkZFvMAo_001452-iLfefQpHa4TjW9KHt.jpg,car,1,Are there any cars in this thermal image?
+1038,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000300-b8o6DWWdxnb7WSnLP.jpg,person,0,Is there at least one person visible in the scene?
+1039,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000300-b8o6DWWdxnb7WSnLP.jpg,car,1,Are there any cars in this thermal image?
+1040,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000314-F6o8pnNhGEsDTGt8H.jpg,person,0,Can you see any people in this infrared frame?
+1041,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000314-F6o8pnNhGEsDTGt8H.jpg,car,1,Can you see any cars in this infrared frame?
+1042,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000329-95DGrhAqsaMWEd3kZ.jpg,person,0,Is there at least one person visible in the scene?
+1043,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000329-95DGrhAqsaMWEd3kZ.jpg,car,1,Can you see any cars in this infrared frame?
+1044,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000343-Gqqo8oZrko4wJtH9D.jpg,person,0,Can you see any people in this infrared frame?
+1045,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000343-Gqqo8oZrko4wJtH9D.jpg,car,1,Is there at least one car visible in the scene?
+1046,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000358-XgCJqzN3cQC8N45Eq.jpg,person,0,Is there at least one person visible in the scene?
+1047,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000358-XgCJqzN3cQC8N45Eq.jpg,car,1,Is there at least one car visible in the scene?
+1048,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000372-K6i5Jsepp8ApHaBFG.jpg,person,0,Are there any people in this thermal image?
+1049,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000372-K6i5Jsepp8ApHaBFG.jpg,car,1,Is there at least one car visible in the scene?
+1050,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000387-nA5wQ4KRxHHr7nDBM.jpg,person,0,Are there any people in this thermal image?
+1051,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000387-nA5wQ4KRxHHr7nDBM.jpg,car,1,Are there any cars in this thermal image?
+1052,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000402-xC9pgAmNpohbXSumD.jpg,person,0,Is there at least one person visible in the scene?
+1053,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000402-xC9pgAmNpohbXSumD.jpg,car,1,Can you see any cars in this infrared frame?
+1054,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000416-YMsuLgnxPwuwBcfz5.jpg,person,0,Is there at least one person visible in the scene?
+1055,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000416-YMsuLgnxPwuwBcfz5.jpg,car,1,Is there at least one car visible in the scene?
+1056,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000431-6cGa2vf6G5AdcgqEj.jpg,person,0,Are there any people in this thermal image?
+1057,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000431-6cGa2vf6G5AdcgqEj.jpg,car,1,Are there any cars in this thermal image?
+1058,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000445-cwNni6ufA9TeoccRr.jpg,person,0,Are there any people in this thermal image?
+1059,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000445-cwNni6ufA9TeoccRr.jpg,car,1,Can you see any cars in this infrared frame?
+1060,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000460-nPNoxErvbaf4SJ4pi.jpg,person,0,Is there at least one person visible in the scene?
+1061,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000460-nPNoxErvbaf4SJ4pi.jpg,car,1,Can you see any cars in this infrared frame?
+1062,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000475-epFvSDB3v7M7N9kiD.jpg,person,0,Is there at least one person visible in the scene?
+1063,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000475-epFvSDB3v7M7N9kiD.jpg,car,1,Is there at least one car visible in the scene?
+1064,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000489-tgh4d5PLFzDTjXDkY.jpg,person,0,Can you see any people in this infrared frame?
+1065,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000489-tgh4d5PLFzDTjXDkY.jpg,car,1,Can you see any cars in this infrared frame?
+1066,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000504-PDpuWZ8PYE9Dg2TAC.jpg,person,0,Can you see any people in this infrared frame?
+1067,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000504-PDpuWZ8PYE9Dg2TAC.jpg,car,1,Is there at least one car visible in the scene?
+1068,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000518-QRZhQ5SfFNRY5jm78.jpg,person,0,Is there at least one person visible in the scene?
+1069,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000518-QRZhQ5SfFNRY5jm78.jpg,car,1,Is there at least one car visible in the scene?
+1070,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000533-KpqGYgSXQc6iMok6a.jpg,person,0,Is there at least one person visible in the scene?
+1071,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000533-KpqGYgSXQc6iMok6a.jpg,car,1,Are there any cars in this thermal image?
+1072,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000548-buMd9ntYpWCuimtm3.jpg,person,0,Can you see any people in this infrared frame?
+1073,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000548-buMd9ntYpWCuimtm3.jpg,car,1,Can you see any cars in this infrared frame?
+1074,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000562-5v9asixLpe28LEaCQ.jpg,person,0,Is there at least one person visible in the scene?
+1075,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000562-5v9asixLpe28LEaCQ.jpg,car,1,Are there any cars in this thermal image?
+1076,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000577-vuZ2mGrpNhCZtPuyG.jpg,person,0,Can you see any people in this infrared frame?
+1077,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000577-vuZ2mGrpNhCZtPuyG.jpg,car,1,Is there at least one car visible in the scene?
+1078,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000591-9TkCrRqyEJatP9exX.jpg,person,0,Is there at least one person visible in the scene?
+1079,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000591-9TkCrRqyEJatP9exX.jpg,car,1,Is there at least one car visible in the scene?
+1080,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000606-KSnqqrCFMqnbcfuNo.jpg,person,0,Can you see any people in this infrared frame?
+1081,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000606-KSnqqrCFMqnbcfuNo.jpg,car,1,Are there any cars in this thermal image?
+1082,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000621-S2icEgW2AW5fzrych.jpg,person,0,Are there any people in this thermal image?
+1083,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000621-S2icEgW2AW5fzrych.jpg,car,1,Is there at least one car visible in the scene?
+1084,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000635-ue2nFWmpZC9A8aaYd.jpg,person,0,Are there any people in this thermal image?
+1085,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000635-ue2nFWmpZC9A8aaYd.jpg,car,1,Can you see any cars in this infrared frame?
+1086,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000650-Qyt79x8SvYHboeyng.jpg,person,0,Can you see any people in this infrared frame?
+1087,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000650-Qyt79x8SvYHboeyng.jpg,car,1,Can you see any cars in this infrared frame?
+1088,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000664-97vkhamhdao9FoFJB.jpg,person,0,Can you see any people in this infrared frame?
+1089,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000664-97vkhamhdao9FoFJB.jpg,car,1,Are there any cars in this thermal image?
+1090,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000679-3ShhHv6syoLvgBZFz.jpg,person,0,Is there at least one person visible in the scene?
+1091,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000679-3ShhHv6syoLvgBZFz.jpg,car,1,Is there at least one car visible in the scene?
+1092,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000694-x85a8swmh7fzjEbzx.jpg,person,0,Can you see any people in this infrared frame?
+1093,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000694-x85a8swmh7fzjEbzx.jpg,car,1,Can you see any cars in this infrared frame?
+1094,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000708-6bwJ3MLRWMsAubx7q.jpg,person,0,Is there at least one person visible in the scene?
+1095,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000708-6bwJ3MLRWMsAubx7q.jpg,car,1,Can you see any cars in this infrared frame?
+1096,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000723-LDeJDyMdnqTYG6ALL.jpg,person,0,Are there any people in this thermal image?
+1097,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000723-LDeJDyMdnqTYG6ALL.jpg,car,1,Can you see any cars in this infrared frame?
+1098,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000737-zhMRsnYeEeYaHx3kz.jpg,person,0,Are there any people in this thermal image?
+1099,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000737-zhMRsnYeEeYaHx3kz.jpg,car,1,Can you see any cars in this infrared frame?
+1100,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000752-HwcMYJRrmGWcruAqw.jpg,person,0,Is there at least one person visible in the scene?
+1101,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000752-HwcMYJRrmGWcruAqw.jpg,car,1,Is there at least one car visible in the scene?
+1102,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000767-mzfRthG2uqoSbAd4d.jpg,person,0,Can you see any people in this infrared frame?
+1103,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000767-mzfRthG2uqoSbAd4d.jpg,car,1,Are there any cars in this thermal image?
+1104,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000781-jaQmFybCeGLcbnR8E.jpg,person,0,Can you see any people in this infrared frame?
+1105,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000781-jaQmFybCeGLcbnR8E.jpg,car,1,Are there any cars in this thermal image?
+1106,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000796-WLcWwGkQSvXPznKou.jpg,person,0,Is there at least one person visible in the scene?
+1107,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000796-WLcWwGkQSvXPznKou.jpg,car,1,Can you see any cars in this infrared frame?
+1108,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000810-YXi3wFm6vfmzAD5zJ.jpg,person,0,Can you see any people in this infrared frame?
+1109,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000810-YXi3wFm6vfmzAD5zJ.jpg,car,1,Can you see any cars in this infrared frame?
+1110,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000825-cpTRiMoRdN378FQ3d.jpg,person,0,Can you see any people in this infrared frame?
+1111,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_ePoikf5LyTTfqchga_000825-cpTRiMoRdN378FQ3d.jpg,car,1,Can you see any cars in this infrared frame?
+1112,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000000-YeeGN5jaSv8jwh2ki.jpg,person,0,Can you see any people in this infrared frame?
+1113,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000000-YeeGN5jaSv8jwh2ki.jpg,car,1,Is there at least one car visible in the scene?
+1114,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000015-kZAYd4GtHybBkYeTw.jpg,person,0,Is there at least one person visible in the scene?
+1115,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000015-kZAYd4GtHybBkYeTw.jpg,car,1,Are there any cars in this thermal image?
+1116,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000030-hJwvkMT7D3uoCPNov.jpg,person,0,Can you see any people in this infrared frame?
+1117,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000030-hJwvkMT7D3uoCPNov.jpg,car,1,Are there any cars in this thermal image?
+1118,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000045-Ce5PpNk5SY3E7vKtv.jpg,person,0,Are there any people in this thermal image?
+1119,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000045-Ce5PpNk5SY3E7vKtv.jpg,car,1,Is there at least one car visible in the scene?
+1120,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000061-nCBnsqqENAFFSvC9E.jpg,person,0,Can you see any people in this infrared frame?
+1121,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000061-nCBnsqqENAFFSvC9E.jpg,car,1,Are there any cars in this thermal image?
+1122,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000076-cijAJahrE732WHBss.jpg,person,0,Can you see any people in this infrared frame?
+1123,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000076-cijAJahrE732WHBss.jpg,car,1,Are there any cars in this thermal image?
+1124,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000091-38fBno58ng3iqndMt.jpg,person,0,Is there at least one person visible in the scene?
+1125,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000091-38fBno58ng3iqndMt.jpg,car,1,Are there any cars in this thermal image?
+1126,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000106-MfMFz4HTKQGntgfqh.jpg,person,0,Can you see any people in this infrared frame?
+1127,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000106-MfMFz4HTKQGntgfqh.jpg,car,1,Can you see any cars in this infrared frame?
+1128,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000122-MxDsdZ4gyAoCKJpLo.jpg,person,0,Are there any people in this thermal image?
+1129,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000122-MxDsdZ4gyAoCKJpLo.jpg,car,1,Can you see any cars in this infrared frame?
+1130,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000137-pBfxDymoqaAAZTNYW.jpg,person,0,Can you see any people in this infrared frame?
+1131,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000137-pBfxDymoqaAAZTNYW.jpg,car,1,Is there at least one car visible in the scene?
+1132,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000152-73DPLDMZrnZkpiEX3.jpg,person,0,Is there at least one person visible in the scene?
+1133,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000152-73DPLDMZrnZkpiEX3.jpg,car,1,Is there at least one car visible in the scene?
+1134,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000167-3iZFqQbbgWb6i6Rxv.jpg,person,0,Can you see any people in this infrared frame?
+1135,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000167-3iZFqQbbgWb6i6Rxv.jpg,car,1,Are there any cars in this thermal image?
+1136,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000183-wtvwKL33qBDCpQaxw.jpg,person,0,Is there at least one person visible in the scene?
+1137,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000183-wtvwKL33qBDCpQaxw.jpg,car,1,Are there any cars in this thermal image?
+1138,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000198-ySfpAAEYx4xG3hLNS.jpg,person,0,Is there at least one person visible in the scene?
+1139,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000198-ySfpAAEYx4xG3hLNS.jpg,car,1,Is there at least one car visible in the scene?
+1140,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000213-KbeG9fT9uzn2AmS7j.jpg,person,0,Is there at least one person visible in the scene?
+1141,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000213-KbeG9fT9uzn2AmS7j.jpg,car,1,Can you see any cars in this infrared frame?
+1142,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000229-fyRait9DvB4dXhBwp.jpg,person,0,Can you see any people in this infrared frame?
+1143,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000229-fyRait9DvB4dXhBwp.jpg,car,1,Are there any cars in this thermal image?
+1144,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000244-xf3Qpgg5FnTyRFXMq.jpg,person,0,Is there at least one person visible in the scene?
+1145,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000244-xf3Qpgg5FnTyRFXMq.jpg,car,1,Is there at least one car visible in the scene?
+1146,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000259-zuASWuNqXgk5httzz.jpg,person,0,Can you see any people in this infrared frame?
+1147,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000259-zuASWuNqXgk5httzz.jpg,car,1,Is there at least one car visible in the scene?
+1148,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000274-qp74YN5Dr5NZZrtZY.jpg,person,0,Can you see any people in this infrared frame?
+1149,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000274-qp74YN5Dr5NZZrtZY.jpg,car,1,Can you see any cars in this infrared frame?
+1150,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000290-cHGonr8btirGfTumF.jpg,person,0,Are there any people in this thermal image?
+1151,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000290-cHGonr8btirGfTumF.jpg,car,1,Can you see any cars in this infrared frame?
+1152,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000305-nWpzgmtQfr3dtZnge.jpg,person,0,Is there at least one person visible in the scene?
+1153,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000305-nWpzgmtQfr3dtZnge.jpg,car,1,Can you see any cars in this infrared frame?
+1154,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000320-JiZ2hHQwWhvqQnJNp.jpg,person,0,Is there at least one person visible in the scene?
+1155,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000320-JiZ2hHQwWhvqQnJNp.jpg,car,1,Can you see any cars in this infrared frame?
+1156,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000335-xQ4MNjseJFCoJxB3r.jpg,person,0,Is there at least one person visible in the scene?
+1157,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000335-xQ4MNjseJFCoJxB3r.jpg,car,1,Is there at least one car visible in the scene?
+1158,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000351-LsW8Cy9x99yRoRXdN.jpg,person,0,Is there at least one person visible in the scene?
+1159,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000351-LsW8Cy9x99yRoRXdN.jpg,car,1,Is there at least one car visible in the scene?
+1160,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000366-H4NCTFgxmoc6m8C4K.jpg,person,0,Are there any people in this thermal image?
+1161,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000366-H4NCTFgxmoc6m8C4K.jpg,car,1,Are there any cars in this thermal image?
+1162,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000381-5ssZqGoMQuwghk4vW.jpg,person,0,Are there any people in this thermal image?
+1163,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000381-5ssZqGoMQuwghk4vW.jpg,car,1,Can you see any cars in this infrared frame?
+1164,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000397-xnB2fjYrz3Go3udw5.jpg,person,0,Are there any people in this thermal image?
+1165,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000397-xnB2fjYrz3Go3udw5.jpg,car,1,Are there any cars in this thermal image?
+1166,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000412-6evGwNypcRyaa6QTh.jpg,person,0,Is there at least one person visible in the scene?
+1167,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000412-6evGwNypcRyaa6QTh.jpg,car,1,Can you see any cars in this infrared frame?
+1168,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000427-q3hXqRd8E44Y3aEr8.jpg,person,0,Are there any people in this thermal image?
+1169,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000427-q3hXqRd8E44Y3aEr8.jpg,car,1,Can you see any cars in this infrared frame?
+1170,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000442-Mr3rTJPGat58voK4x.jpg,person,0,Are there any people in this thermal image?
+1171,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000442-Mr3rTJPGat58voK4x.jpg,car,1,Are there any cars in this thermal image?
+1172,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000458-4TuCZRqaYjPcuMsAd.jpg,person,0,Can you see any people in this infrared frame?
+1173,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000458-4TuCZRqaYjPcuMsAd.jpg,car,1,Can you see any cars in this infrared frame?
+1174,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000473-WWobz6GqXgamkXxKn.jpg,person,0,Are there any people in this thermal image?
+1175,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000473-WWobz6GqXgamkXxKn.jpg,car,1,Can you see any cars in this infrared frame?
+1176,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000488-L3XPS8dEraigcivCK.jpg,person,0,Is there at least one person visible in the scene?
+1177,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000488-L3XPS8dEraigcivCK.jpg,car,1,Can you see any cars in this infrared frame?
+1178,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000503-rMnhuSvpgPzZuArHK.jpg,person,0,Can you see any people in this infrared frame?
+1179,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000503-rMnhuSvpgPzZuArHK.jpg,car,1,Can you see any cars in this infrared frame?
+1180,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000519-vgSvtETH83wJsczFn.jpg,person,0,Are there any people in this thermal image?
+1181,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000519-vgSvtETH83wJsczFn.jpg,car,1,Can you see any cars in this infrared frame?
+1182,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000534-PB4vGvxj9YMsNQMpe.jpg,person,0,Is there at least one person visible in the scene?
+1183,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000534-PB4vGvxj9YMsNQMpe.jpg,car,1,Is there at least one car visible in the scene?
+1184,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000549-YLyLjTtQidjqBzgHe.jpg,person,0,Can you see any people in this infrared frame?
+1185,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_t3f7QC8hZr6zYXpEZ_000549-YLyLjTtQidjqBzgHe.jpg,car,1,Is there at least one car visible in the scene?
+1186,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000368-HL5TWn88BNW8astxS.jpg,person,1,Can you see any people in this infrared frame?
+1187,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000368-HL5TWn88BNW8astxS.jpg,car,1,Is there at least one car visible in the scene?
+1188,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000373-cFKeq6rSxWTpNBDTA.jpg,person,1,Is there at least one person visible in the scene?
+1189,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000373-cFKeq6rSxWTpNBDTA.jpg,car,1,Are there any cars in this thermal image?
+1190,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000379-uFhfeJQrCyS2HKRJi.jpg,person,1,Is there at least one person visible in the scene?
+1191,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000379-uFhfeJQrCyS2HKRJi.jpg,car,1,Is there at least one car visible in the scene?
+1192,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000384-m29vgtQHExbtiywKT.jpg,person,1,Are there any people in this thermal image?
+1193,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000384-m29vgtQHExbtiywKT.jpg,car,1,Can you see any cars in this infrared frame?
+1194,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000390-QqyWFgb6PgSKHncp9.jpg,person,1,Is there at least one person visible in the scene?
+1195,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000390-QqyWFgb6PgSKHncp9.jpg,car,1,Is there at least one car visible in the scene?
+1196,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000396-7meGEM5KHZHKNZvWB.jpg,person,1,Can you see any people in this infrared frame?
+1197,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000396-7meGEM5KHZHKNZvWB.jpg,car,1,Is there at least one car visible in the scene?
+1198,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000401-Y4yPEyf24wgxS5wuJ.jpg,person,1,Is there at least one person visible in the scene?
+1199,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000401-Y4yPEyf24wgxS5wuJ.jpg,car,1,Is there at least one car visible in the scene?
+1200,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000407-xjDeoryTfQffTPzJz.jpg,person,1,Is there at least one person visible in the scene?
+1201,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000407-xjDeoryTfQffTPzJz.jpg,car,1,Is there at least one car visible in the scene?
+1202,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000412-DP8EwDn5Lpm8JkoGE.jpg,person,1,Are there any people in this thermal image?
+1203,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000412-DP8EwDn5Lpm8JkoGE.jpg,car,1,Is there at least one car visible in the scene?
+1204,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000418-HyGpLkBmfkxxHSFNr.jpg,person,1,Is there at least one person visible in the scene?
+1205,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000418-HyGpLkBmfkxxHSFNr.jpg,car,1,Is there at least one car visible in the scene?
+1206,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000424-NzZwCHGLMQPnBCCWs.jpg,person,1,Are there any people in this thermal image?
+1207,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000424-NzZwCHGLMQPnBCCWs.jpg,car,1,Can you see any cars in this infrared frame?
+1208,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000429-Ks66ifEjR6L6K6iHH.jpg,person,1,Is there at least one person visible in the scene?
+1209,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000429-Ks66ifEjR6L6K6iHH.jpg,car,1,Can you see any cars in this infrared frame?
+1210,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000435-PyuW5c2SiWxzxkcer.jpg,person,1,Is there at least one person visible in the scene?
+1211,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000435-PyuW5c2SiWxzxkcer.jpg,car,1,Are there any cars in this thermal image?
+1212,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000441-bgd6jEJWb3hhLh9rY.jpg,person,1,Are there any people in this thermal image?
+1213,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000441-bgd6jEJWb3hhLh9rY.jpg,car,1,Can you see any cars in this infrared frame?
+1214,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000446-X9zPa23NrYM9iE6tq.jpg,person,1,Can you see any people in this infrared frame?
+1215,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000446-X9zPa23NrYM9iE6tq.jpg,car,1,Can you see any cars in this infrared frame?
+1216,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000452-YdpLwa5RJgeobKqZp.jpg,person,1,Is there at least one person visible in the scene?
+1217,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000452-YdpLwa5RJgeobKqZp.jpg,car,1,Is there at least one car visible in the scene?
+1218,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000457-5pbaFDpNTKkfHKbES.jpg,person,1,Are there any people in this thermal image?
+1219,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000457-5pbaFDpNTKkfHKbES.jpg,car,1,Can you see any cars in this infrared frame?
+1220,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000463-gvLarQTtqaeW9g5MT.jpg,person,1,Is there at least one person visible in the scene?
+1221,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000463-gvLarQTtqaeW9g5MT.jpg,car,1,Can you see any cars in this infrared frame?
+1222,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000469-pGrGj5qq8d9t5M9w7.jpg,person,1,Can you see any people in this infrared frame?
+1223,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000469-pGrGj5qq8d9t5M9w7.jpg,car,1,Can you see any cars in this infrared frame?
+1224,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000474-coJmmznCBdHMCrND8.jpg,person,1,Are there any people in this thermal image?
+1225,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000474-coJmmznCBdHMCrND8.jpg,car,1,Are there any cars in this thermal image?
+1226,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000480-aWSuzqzRxhFb8zSj5.jpg,person,1,Can you see any people in this infrared frame?
+1227,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000480-aWSuzqzRxhFb8zSj5.jpg,car,1,Is there at least one car visible in the scene?
+1228,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000486-rEMXqRNvEDwTrivWi.jpg,person,1,Can you see any people in this infrared frame?
+1229,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000486-rEMXqRNvEDwTrivWi.jpg,car,1,Can you see any cars in this infrared frame?
+1230,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000491-QmGQCP84Kryc4GHK7.jpg,person,1,Can you see any people in this infrared frame?
+1231,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000491-QmGQCP84Kryc4GHK7.jpg,car,1,Are there any cars in this thermal image?
+1232,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000497-wp7yMNq64t2sNmMik.jpg,person,1,Can you see any people in this infrared frame?
+1233,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000497-wp7yMNq64t2sNmMik.jpg,car,1,Can you see any cars in this infrared frame?
+1234,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000502-RydGgEAiFTX7nDsz9.jpg,person,1,Can you see any people in this infrared frame?
+1235,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000502-RydGgEAiFTX7nDsz9.jpg,car,1,Are there any cars in this thermal image?
+1236,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000508-ScdS2vXpsHpeRhCnN.jpg,person,1,Can you see any people in this infrared frame?
+1237,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000508-ScdS2vXpsHpeRhCnN.jpg,car,1,Can you see any cars in this infrared frame?
+1238,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000514-BRKqpBCgk9DM7HvrG.jpg,person,1,Is there at least one person visible in the scene?
+1239,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000514-BRKqpBCgk9DM7HvrG.jpg,car,1,Is there at least one car visible in the scene?
+1240,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000519-sk9vNJgbgx6yJDRKd.jpg,person,1,Can you see any people in this infrared frame?
+1241,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000519-sk9vNJgbgx6yJDRKd.jpg,car,1,Are there any cars in this thermal image?
+1242,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000525-nTh6KG8aAfWkwDuWD.jpg,person,1,Are there any people in this thermal image?
+1243,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000525-nTh6KG8aAfWkwDuWD.jpg,car,1,Is there at least one car visible in the scene?
+1244,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000531-b6Dw7RR5NwkpN6NrF.jpg,person,1,Are there any people in this thermal image?
+1245,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000531-b6Dw7RR5NwkpN6NrF.jpg,car,1,Is there at least one car visible in the scene?
+1246,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000536-rYrFaSL9FbSZvYDNN.jpg,person,1,Is there at least one person visible in the scene?
+1247,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000536-rYrFaSL9FbSZvYDNN.jpg,car,1,Is there at least one car visible in the scene?
+1248,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000542-t52Hewns3Smg7j3H7.jpg,person,1,Are there any people in this thermal image?
+1249,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000542-t52Hewns3Smg7j3H7.jpg,car,1,Are there any cars in this thermal image?
+1250,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000547-PEfqq3BYkLLFRHMj6.jpg,person,1,Can you see any people in this infrared frame?
+1251,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000547-PEfqq3BYkLLFRHMj6.jpg,car,1,Is there at least one car visible in the scene?
+1252,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000553-oDXn5XGupXFjmsnhQ.jpg,person,1,Is there at least one person visible in the scene?
+1253,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000553-oDXn5XGupXFjmsnhQ.jpg,car,1,Is there at least one car visible in the scene?
+1254,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000559-cgAxaEkCh6aQPzEtk.jpg,person,1,Is there at least one person visible in the scene?
+1255,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000559-cgAxaEkCh6aQPzEtk.jpg,car,1,Are there any cars in this thermal image?
+1256,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000564-MkvyaGaNzmwwwsQx5.jpg,person,1,Can you see any people in this infrared frame?
+1257,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000564-MkvyaGaNzmwwwsQx5.jpg,car,1,Is there at least one car visible in the scene?
+1258,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000570-aWwfrdCnPtYwBuDZJ.jpg,person,1,Can you see any people in this infrared frame?
+1259,presence,/path/to/datasets/FLIR-V2/flir_test_300/flir_vbrSzr4vFTm5QwuGH_000570-aWwfrdCnPtYwBuDZJ.jpg,car,1,Can you see any cars in this infrared frame?

@@ -1,0 +1,110 @@
+THERMAL VLM - CROSS-DATASET RESULTS ON FLIR ADAS V2 (VIDEO_THERMAL_TEST)
+Generated: 2026-11-03 06:13   (re-run record_c3i_results.py to update)
+
+TEST SET
+  300 frames (640x512) sampled evenly from the 8 videos of FLIR ADAS v2 video_thermal_test, the split the
+  detector held out (it was trained on images_thermal_train); unseen by the VLMs (fine-tuned on LYNRED).
+  Conditions from FLIR video tags: night+fog 75, night+rain 75, day 38, dawn 37, untagged 75.
+  Ground truth: FLIR human COCO boxes (person, car; FLIR has no pole class).
+  Questions: 600 counting + 600 presence (Top-1 over these 1,200). No reference captions.
+
+RUN STATUS
+  Gemma-3-4B             Base (zero-shot)  done (2026-11-03 05:00)
+  Gemma-3-4B             QLoRA             done (2026-11-03 02:36)
+  Qwen3-VL-4B            Base (zero-shot)  done (2026-11-03 03:11)
+  Qwen3-VL-4B            QLoRA             done (2026-11-03 03:40)
+  Qwen2.5-VL-7B          Base (zero-shot)  done (2026-11-03 04:10)
+  Qwen2.5-VL-7B          QLoRA             done (2026-11-03 04:33)
+  Llama-3.2-11B-Vision   Base (zero-shot)  done (2026-11-03 05:02)
+  Llama-3.2-11B-Vision   QLoRA             done (2026-11-03 05:37)
+  Pixtral-12B            Base (zero-shot)  done (2026-11-03 05:34)
+  Pixtral-12B            QLoRA             done (2026-11-03 06:11)
+
+VLM RESULTS (Top-1 over counting + presence; JSON exact = all three counts correct)
+                                       Top-1 Acc (%)        95% CI  Count Acc (%)  Count MAE  Presence Acc (%)  Person Acc (%)  Car Acc (%)  Day Acc (%)  Dawn Acc (%)  Night Acc (%)  Untagged Acc (%)
+Model                Setting                                                                                                                                                                           
+Gemma-3-4B           Base (zero-shot)           34.8  [32.1, 37.5]           22.7        2.6              46.8            34.8         34.7         46.7          43.9           35.8              22.0
+                     QLoRA                      48.9  [46.2, 51.7]           30.3        3.6              67.5            62.3         35.5         48.0          43.9           48.5              52.7
+Qwen3-VL-4B          Base (zero-shot)           63.0  [60.3, 65.9]           44.2        2.5              81.8            73.7         52.3         51.3          39.9           76.0              54.3
+                     QLoRA                      58.0  [55.3, 60.8]           38.5        3.5              77.5            70.2         45.8         49.3          42.6           63.5              59.0
+Qwen2.5-VL-7B        Base (zero-shot)           51.1  [48.1, 54.0]           35.0        2.6              67.2            61.0         41.2         31.6          33.1           63.0              46.0
+                     QLoRA                      56.9  [54.1, 60.0]           30.2        3.6              83.7            58.0         55.8         46.1          41.9           67.0              49.7
+Llama-3.2-11B-Vision Base (zero-shot)           56.2  [53.4, 58.9]           34.3        2.6              78.0            65.2         47.2         49.3          37.2           64.2              53.0
+                     QLoRA                      56.6  [53.8, 59.4]           37.2        3.6              76.0            69.5         43.7         48.7          40.5           64.8              52.0
+Pixtral-12B          Base (zero-shot)           51.8  [49.0, 54.5]           22.5        2.6              81.2            59.7         44.0         44.1          38.5           56.8              52.3
+                     QLoRA                      56.4  [53.6, 59.2]           30.7        3.6              82.2            59.0         53.8         48.7          42.6           66.7              46.7
+
+COUNTING BIAS / UNUSABLE ANSWERS
+                                       Count mean signed error  Count Acc GT<=2 (%)  Count Acc GT>=3 (%)  Unusable presence (%)
+Model                Setting                                                                                                   
+Gemma-3-4B           Base (zero-shot)                     0.29                32.22                11.07                  41.50
+                     QLoRA                               -3.53                55.32                 0.00                   0.00
+Qwen3-VL-4B          Base (zero-shot)                    -2.44                79.64                 1.11                   0.33
+                     QLoRA                               -3.35                70.21                 0.00                   0.00
+Qwen2.5-VL-7B        Base (zero-shot)                    -2.50                63.53                 0.37                  21.67
+                     QLoRA                               -3.27                55.02                 0.00                   0.00
+Llama-3.2-11B-Vision Base (zero-shot)                    -2.37                61.09                 1.85                   4.83
+                     QLoRA                               -3.51                67.78                 0.00                   0.00
+Pixtral-12B          Base (zero-shot)                    -1.23                38.91                 2.58                   1.50
+                     QLoRA                               -3.30                55.93                 0.00                   0.00
+
+EFFICIENCY
+                                       VRAM after load (GB)  Peak VRAM (GB)  Median latency short (s)
+Model                Setting                                                                         
+Gemma-3-4B           Base (zero-shot)                  8.02           11.36                      9.89
+                     QLoRA                             4.38            7.66                      3.55
+Qwen3-VL-4B          Base (zero-shot)                  8.28            8.39                      2.02
+                     QLoRA                             4.14            4.24                      0.93
+Qwen2.5-VL-7B        Base (zero-shot)                 15.46           15.55                      1.49
+                     QLoRA                             6.62            6.77                      0.81
+Llama-3.2-11B-Vision Base (zero-shot)                 19.89           20.74                      0.93
+                     QLoRA                             6.92            7.67                      1.29
+Pixtral-12B          Base (zero-shot)                 23.64           24.01                      1.53
+                     QLoRA                             8.21            8.65                      1.30
+
+PAIRED SIGNIFICANCE (exact McNemar, Holm within each family)
+                                   Comparison                 Type  Acc A (%)  Acc B (%)  Only A correct  Only B correct            p     p (Holm)
+                    Gemma-3-4B: QLoRA vs Base        within family       48.9       34.8             267              97 1.735000e-19 8.675000e-19
+                   Qwen3-VL-4B: QLoRA vs Base        within family       58.0       63.0              57             117 6.323000e-06 2.529000e-05
+                 Qwen2.5-VL-7B: QLoRA vs Base        within family       56.9       51.1             176             106 3.650000e-05 1.095000e-04
+          Llama-3.2-11B-Vision: QLoRA vs Base        within family       56.6       56.2              92              87 7.651000e-01 7.651000e-01
+                   Pixtral-12B: QLoRA vs Base        within family       56.4       51.8             182             127 2.077000e-03 4.154000e-03
+            Gemma-3-4B vs Qwen3-VL-4B (QLoRA) between QLoRA models       48.9       58.0              29             138 3.312000e-18 3.312000e-17
+          Gemma-3-4B vs Qwen2.5-VL-7B (QLoRA) between QLoRA models       48.9       56.9              91             187 8.722000e-09 6.978000e-08
+   Gemma-3-4B vs Llama-3.2-11B-Vision (QLoRA) between QLoRA models       48.9       56.6              51             143 2.721000e-11 2.449000e-10
+            Gemma-3-4B vs Pixtral-12B (QLoRA) between QLoRA models       48.9       56.4              99             189 1.250000e-07 8.749000e-07
+         Qwen3-VL-4B vs Qwen2.5-VL-7B (QLoRA) between QLoRA models       58.0       56.9             101              88 3.828000e-01 1.000000e+00
+  Qwen3-VL-4B vs Llama-3.2-11B-Vision (QLoRA) between QLoRA models       58.0       56.6              86              69 1.986000e-01 1.000000e+00
+           Qwen3-VL-4B vs Pixtral-12B (QLoRA) between QLoRA models       58.0       56.4             125             106 2.362000e-01 1.000000e+00
+Qwen2.5-VL-7B vs Llama-3.2-11B-Vision (QLoRA) between QLoRA models       56.9       56.6             125             121 8.484000e-01 1.000000e+00
+         Qwen2.5-VL-7B vs Pixtral-12B (QLoRA) between QLoRA models       56.9       56.4              85              79 6.963000e-01 1.000000e+00
+  Llama-3.2-11B-Vision vs Pixtral-12B (QLoRA) between QLoRA models       56.6       56.4             113             111 9.467000e-01 1.000000e+00
+
+DETECTOR (FLIR-fine-tuned YOLOv8n) vs FLIR boxes (held-out FLIR test split: in-domain sensor for the detector), IoU 0.5, conf 0.40
+           Method  Class  GT boxes  Precision  Recall   F1  AP50
+YOLOv8n (FLIR-ft) person       688       88.1    47.4 61.6  55.4
+YOLOv8n (FLIR-ft)    car      1810       85.4    38.1 52.7  48.1
+YOLOv8n (FLIR-ft)   bike         5        0.0     0.0  0.0   0.0
+
+DETECTOR-GROUNDED ANSWERING
+                                            Top-1 (%)  Count acc (%)  Count MAE  Presence acc (%)  Person (%)  Car (%)  Day (%)  Dawn (%)  Night (%)  Untagged (%)  From detector (%)
+method                                                                                                                                                                               
+YOLO only                                        68.8           45.7        2.2              91.8        77.0     60.5     52.6      45.9       81.2          63.3              100.0
+YOLO + Gemma-3-4B QLoRA fallback                 62.3           41.5        2.3              83.0        63.8     60.7     52.6      46.6       71.5          56.3               73.5
+YOLO + Qwen3-VL-4B QLoRA fallback                66.8           42.8        2.3              90.8        72.2     61.5     52.6      46.6       77.2          63.3               73.5
+YOLO + Qwen2.5-VL-7B QLoRA fallback              62.2           33.3        2.4              91.0        59.8     64.5     52.6      45.9       74.2          51.0               73.5
+YOLO + Llama-3.2-11B-Vision QLoRA fallback       67.2           44.0        2.3              90.3        71.2     63.2     52.6      46.6       77.8          63.3               73.5
+YOLO + Pixtral-12B QLoRA fallback                62.7           34.2        2.4              91.2        60.5     64.8     52.6      47.3       73.7          53.3               73.5
+
+DUAL vs SINGLE PATHWAYS (exact McNemar, Holm)
+                                                             Comparison  Acc A (%)  Acc B (%)  Only A correct  Only B correct       p p (Holm)
+                    YOLO + Gemma-3-4B fallback vs Gemma-3-4B QLoRA only       62.3       48.9             170              10 1.1e-38  1.1e-37
+                                YOLO + Gemma-3-4B fallback vs YOLO only       62.3       68.8               5              83 2.7e-19  1.9e-18
+                  YOLO + Qwen3-VL-4B fallback vs Qwen3-VL-4B QLoRA only       66.8       58.0             121              15 9.0e-22  7.2e-21
+                               YOLO + Qwen3-VL-4B fallback vs YOLO only       66.8       68.8              10              33 6.1e-04    0.001
+              YOLO + Qwen2.5-VL-7B fallback vs Qwen2.5-VL-7B QLoRA only       62.2       56.9              75              12 2.7e-12  1.1e-11
+                             YOLO + Qwen2.5-VL-7B fallback vs YOLO only       62.2       68.8              25             104 1.2e-12  6.0e-12
+YOLO + Llama-3.2-11B-Vision fallback vs Llama-3.2-11B-Vision QLoRA only       67.2       56.6             150              23 4.9e-24  4.4e-23
+                      YOLO + Llama-3.2-11B-Vision fallback vs YOLO only       67.2       68.8              18              37   0.014    0.014
+                  YOLO + Pixtral-12B fallback vs Pixtral-12B QLoRA only       62.7       56.4              85              10 5.8e-16  3.5e-15
+                               YOLO + Pixtral-12B fallback vs YOLO only       62.7       68.8              31             104 2.1e-10  6.2e-10

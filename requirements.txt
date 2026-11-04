@@ -1,0 +1,51 @@
+# ThermVLADAS — Python 3.11, Linux, NVIDIA GPU (CUDA 12.x or 13.x driver).
+# Versions are the ones the paper's results were produced with.
+# Install PyTorch FIRST for your CUDA version (see README.md, step 2), then:
+#     pip install -r requirements.txt
+
+# ---- core deep learning (torch is installed separately, see README) ----
+# torch==2.11.0
+# torchvision==0.26.0
+transformers==5.5.0
+trl==0.24.0
+peft==0.20.0
+accelerate==1.14.0
+bitsandbytes==0.50.1
+xformers==0.0.35
+datasets==4.3.0
+huggingface_hub==1.30.0
+safetensors==0.8.0
+tokenizers==0.22.2
+sentencepiece==0.2.2
+protobuf
+
+# ---- fast 4-bit fine-tuning of the VLMs (QLoRA) ----
+unsloth==2026.8.18
+unsloth_zoo==2026.8.12
+qwen-vl-utils==0.0.14
+
+# ---- thermal detector ----
+ultralytics==8.3.163
+opencv-python==4.12.0.88
+
+# ---- data, metrics and statistics ----
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.16.0
+pillow==11.3.0
+matplotlib==3.10.3
+seaborn==0.13.2
+tqdm==4.70.0
+pycocotools==2.0.10
+pycocoevalcap==1.2
+
+# ---- Thermal VLM Studio (interactive app) ----
+gradio==5.47.0
+
+# ---- notebooks and tests ----
+jupyterlab==4.4.3
+notebook==7.4.3
+ipykernel==6.29.5
+ipywidgets==8.1.8
+nbformat==5.10.4
+pytest

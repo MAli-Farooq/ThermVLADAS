@@ -1,0 +1,4 @@
+Method,Class,GT boxes,Precision,Recall,F1,AP50
+YOLOv8n (FLIR-ft),person,688,88.11,47.38,61.63,55.41
+YOLOv8n (FLIR-ft),car,1810,85.4,38.12,52.71,48.07
+YOLOv8n (FLIR-ft),bike,5,0.0,0.0,0.0,0.03

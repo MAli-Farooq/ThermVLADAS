@@ -1,0 +1,26 @@
+\begin{table}
+\caption{Top-1 accuracy (\%) by task, class and illumination condition on the c3i set (All: 1800, Count: 900, Presence: 900, Person: 600, Car: 600, Pole: 600, Day: 1080, Evening: 360, Night: 360 questions).}
+\label{tab:breakdown_c3i}
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+ &  & All & Count & Presence & Person & Car & Pole & Day & Evening & Night \\
+Model & Setting &  &  &  &  &  &  &  &  &  \\
+\midrule
+\multirow[t]{2}{*}{Gemma-3-4B} & Base & 34.7 & 16.2 & 53.2 & 21.5 & 43.2 & 39.5 & 28.7 & 35.6 & 51.9 \\
+ & QLoRA & 56.7 & 46.7 & 66.7 & 69.5 & 53.7 & 46.8 & 53.1 & 55.0 & 68.9 \\
+\cline{1-11}
+\multirow[t]{2}{*}{Qwen3-VL-4B} & Base & 71.9 & 60.0 & 83.9 & 90.8 & 67.8 & 57.2 & 71.2 & 64.4 & 81.7 \\
+ & QLoRA & 67.7 & 52.6 & 82.8 & 86.7 & 61.8 & 54.5 & 65.6 & 65.6 & 76.1 \\
+\cline{1-11}
+\multirow[t]{2}{*}{Qwen2.5-VL-7B} & Base & 58.2 & 47.9 & 68.6 & 71.7 & 50.8 & 52.2 & 55.7 & 48.3 & 75.6 \\
+ & QLoRA & 56.7 & 33.9 & 79.6 & 61.0 & 59.7 & 49.5 & 53.8 & 56.9 & 65.3 \\
+\cline{1-11}
+\multirow[t]{2}{*}{Llama-3.2-11B-Vision} & Base & 67.6 & 55.1 & 80.1 & 82.0 & 68.0 & 52.8 & 65.5 & 60.8 & 80.8 \\
+ & QLoRA & 62.5 & 48.1 & 76.9 & 80.3 & 55.2 & 52.0 & 59.6 & 57.5 & 76.1 \\
+\cline{1-11}
+\multirow[t]{2}{*}{Pixtral-12B} & Base & 43.7 & 27.1 & 60.2 & 51.7 & 41.2 & 38.2 & 37.6 & 40.8 & 64.7 \\
+ & QLoRA & 53.9 & 32.9 & 75.0 & 58.3 & 52.7 & 50.8 & 50.6 & 52.5 & 65.6 \\
+\cline{1-11}
+\bottomrule
+\end{tabular}
+\end{table}

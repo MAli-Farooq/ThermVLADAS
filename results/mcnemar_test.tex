@@ -1,0 +1,25 @@
+\begin{table}
+\caption{Exact McNemar tests on paired Top-1 outcomes (test set). Holm correction is applied separately within the base-vs-QLoRA family and the QLoRA pairwise family.}
+\label{tab:mcnemar_test}
+\begin{tabular}{lrrrrll}
+\toprule
+Comparison & Acc A (\%) & Acc B (\%) & Only A correct & Only B correct & p & p (Holm) \\
+\midrule
+Gemma-3-4B: QLoRA vs Base & 54.0 & 47.6 & 208 & 131 & 3.4e-05 & 6.8e-05 \\
+Qwen3-VL-4B: QLoRA vs Base & 55.6 & 49.7 & 117 & 47 & 4.5e-08 & 1.3e-07 \\
+Qwen2.5-VL-7B: QLoRA vs Base & 52.3 & 34.8 & 252 & 44 & 1.3e-36 & 6.7e-36 \\
+Llama-3.2-11B-Vision: QLoRA vs Base & 50.6 & 49.1 & 120 & 102 & 0.254 & 0.254 \\
+Pixtral-12B: QLoRA vs Base & 53.5 & 42.9 & 239 & 113 & 1.6e-11 & 6.6e-11 \\
+Gemma-3-4B vs Qwen3-VL-4B (QLoRA) & 54.0 & 55.6 & 46 & 64 & 0.105 & 0.436 \\
+Gemma-3-4B vs Qwen2.5-VL-7B (QLoRA) & 54.0 & 52.3 & 79 & 58 & 0.087 & 0.436 \\
+Gemma-3-4B vs Llama-3.2-11B-Vision (QLoRA) & 54.0 & 50.6 & 85 & 44 & 3.9e-04 & 0.003 \\
+Gemma-3-4B vs Pixtral-12B (QLoRA) & 54.0 & 53.5 & 69 & 63 & 0.664 & 0.664 \\
+Qwen3-VL-4B vs Qwen2.5-VL-7B (QLoRA) & 55.6 & 52.3 & 65 & 26 & 5.3e-05 & 4.8e-04 \\
+Qwen3-VL-4B vs Llama-3.2-11B-Vision (QLoRA) & 55.6 & 50.6 & 91 & 32 & 9.7e-08 & 9.7e-07 \\
+Qwen3-VL-4B vs Pixtral-12B (QLoRA) & 55.6 & 53.5 & 60 & 36 & 0.018 & 0.111 \\
+Qwen2.5-VL-7B vs Llama-3.2-11B-Vision (QLoRA) & 52.3 & 50.6 & 76 & 56 & 0.098 & 0.436 \\
+Qwen2.5-VL-7B vs Pixtral-12B (QLoRA) & 52.3 & 53.5 & 50 & 65 & 0.191 & 0.436 \\
+Llama-3.2-11B-Vision vs Pixtral-12B (QLoRA) & 50.6 & 53.5 & 43 & 78 & 0.002 & 0.013 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,16 @@
+Comparison,Type,Acc A (%),Acc B (%),Only A correct,Only B correct,p,p (Holm)
+Gemma-3-4B: QLoRA vs Base,within family,48.92,34.75,267,97,1.735e-19,8.675e-19
+Qwen3-VL-4B: QLoRA vs Base,within family,58,63,57,117,6.323e-06,2.529e-05
+Qwen2.5-VL-7B: QLoRA vs Base,within family,56.92,51.08,176,106,3.65e-05,0.0001095
+Llama-3.2-11B-Vision: QLoRA vs Base,within family,56.58,56.17,92,87,0.7651,0.7651
+Pixtral-12B: QLoRA vs Base,within family,56.42,51.83,182,127,0.002077,0.004154
+Gemma-3-4B vs Qwen3-VL-4B (QLoRA),between QLoRA models,48.92,58,29,138,3.312e-18,3.312e-17
+Gemma-3-4B vs Qwen2.5-VL-7B (QLoRA),between QLoRA models,48.92,56.92,91,187,8.722e-09,6.978e-08
+Gemma-3-4B vs Llama-3.2-11B-Vision (QLoRA),between QLoRA models,48.92,56.58,51,143,2.721e-11,2.449e-10
+Gemma-3-4B vs Pixtral-12B (QLoRA),between QLoRA models,48.92,56.42,99,189,1.25e-07,8.749e-07
+Qwen3-VL-4B vs Qwen2.5-VL-7B (QLoRA),between QLoRA models,58,56.92,101,88,0.3828,1
+Qwen3-VL-4B vs Llama-3.2-11B-Vision (QLoRA),between QLoRA models,58,56.58,86,69,0.1986,1
+Qwen3-VL-4B vs Pixtral-12B (QLoRA),between QLoRA models,58,56.42,125,106,0.2362,1
+Qwen2.5-VL-7B vs Llama-3.2-11B-Vision (QLoRA),between QLoRA models,56.92,56.58,125,121,0.8484,1
+Qwen2.5-VL-7B vs Pixtral-12B (QLoRA),between QLoRA models,56.92,56.42,85,79,0.6963,1
+Llama-3.2-11B-Vision vs Pixtral-12B (QLoRA),between QLoRA models,56.58,56.42,113,111,0.9467,1

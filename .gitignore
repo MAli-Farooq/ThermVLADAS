@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+unsloth_compiled_cache/
+
+# local paths written by scripts/set_paths.py
+.paths.json
+
+# checkpoints, run outputs and datasets (too large for git)
+LLAMA/
+QWEN/
+QWEN-4B/
+GEMMA/
+PIXTRAL/
+outputs-*/
+training_plots-*/
+final-test-results/
+datasets/
+*.safetensors
+*.bin
+!weights/flir_yolov8n_finetuned.pt
+
+# never commit credentials
+token.txt
+*token*.txt
