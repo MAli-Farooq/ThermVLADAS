@@ -77,9 +77,15 @@ ThermVLADAS-code/
 └── tests/                     CPU-only unit tests
 ```
 
-The VLM adapter checkpoints are **not** in this repository because they are several GB each. Train them
-with section 5, or place downloaded adapters in the folders listed in
+The VLM adapter checkpoints (75–143 MB each) are **not** in this repository. They are published separately in
+the [ThermVLADAS collection on Hugging Face](https://huggingface.co/collections/MAli-Farooq/thermvladas-6aec6f17c6db9fcb656cb555).
+You can also train them with section 5. Place the adapters in the folders listed in
 [Checkpoint layout](#checkpoint-layout).
+
+> **Note:** the Llama-3.2-11B-Vision adapter is not released because of licence restrictions. The Llama 3.2
+> Community License does not grant rights to its multimodal models to individuals or companies based in the
+> European Union. The Llama results are reported in the paper, and the adapter can be reproduced with
+> `notebooks/training/train_Llama-3.2-11B-Vision.ipynb`.
 
 ---
 
@@ -432,7 +438,7 @@ Main findings:
 ```bibtex
 @article{thermvladas2026,
   title   = {ThermVLADAS: Grounded Vision-Language Understanding for LWIR Driving Scenes},
-  author  = {Muhammad Ali Farooq, Fatima Khalid, and Peter Corcoran},
+  author  = {Muhammad Ali Farooq and Fatima Khalid and Peter Corcoran},
   journal = {[Venue]},
   year    = {2026}
 }
