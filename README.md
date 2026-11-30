@@ -1,9 +1,10 @@
 
+# ThermVLADAS — Grounded Vision-Language Understanding for LWIR Driving Scenes
+
 <p align="center">
   <img src="images/social-preview-visual.png" alt="Thermal detections from the LYNRED, C3I and FLIR ADAS test sets" width="100%">
 </p>
 
-# ThermVLADAS — Grounded Vision-Language Understanding for LWIR Driving Scenes
 
 Code for adapting vision-language models (VLMs) to long-wave infrared (LWIR) thermal driving scenes,
 combining them with a thermal YOLO detector in a **dual pathway**, evaluating every configuration on three
