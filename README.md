@@ -437,9 +437,9 @@ Main findings:
 
 ```bibtex
 @article{thermvladas2026,
-  title   = {ThermVLADAS: Grounded Vision-Language Understanding for LWIR Driving Scenes},
-  author  = {Muhammad Ali Farooq and Fatima Khalid and Peter Corcoran},
-  journal = {[Venue]},
+  title   = {ThermVLADAS: Hybrid Vision–Language and Detector Ensembling for Thermal Scene Understanding in Autonomous Driving},
+  author  = {Muhammad Ali Farooq, Fatima Khalid, and Peter Corcoran},
+  journal = {[IEEE Transactions Journal]},
   year    = {2026}
 }
 ```
